@@ -1,0 +1,28 @@
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\client_app.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    61   438.08 MiB   438.08 MiB           1   @app.evaluate()
+    62                                         @profile_to_file("client_evaluate")
+    63                                         def evaluate(msg: Message, context: Context):
+    64   438.08 MiB     0.00 MiB           1       model = Net()
+    65   438.08 MiB     0.00 MiB           1       model.load_state_dict(msg.content["arrays"].to_torch_state_dict())
+    66   438.08 MiB     0.00 MiB           1       device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+    67                                         
+    68   438.08 MiB     0.00 MiB           1       _, valloader = _carregar_dados_cliente(context)
+    69   441.77 MiB     3.68 MiB           2       (eval_loss, eval_acc), metricas_ram = executar_com_monitor_ram(
+    70   438.08 MiB     0.00 MiB           1           test_fn, model, valloader, device
+    71                                             )
+    72                                         
+    73   441.77 MiB     0.00 MiB           2       metrics = {
+    74   441.77 MiB     0.00 MiB           1           "eval_loss": eval_loss,
+    75   441.77 MiB     0.00 MiB           1           "eval_acc": eval_acc,
+    76   441.77 MiB     0.00 MiB           1           "num-examples": len(valloader.dataset),
+    77   441.77 MiB     0.00 MiB           1           **metricas_ram,
+    78                                             }
+    79   441.77 MiB     0.00 MiB           2       return Message(
+    80   441.77 MiB     0.00 MiB           1           content=RecordDict({"metrics": MetricRecord(metrics)}),
+    81   441.77 MiB     0.00 MiB           1           reply_to=msg,
+    82                                             )
+
+

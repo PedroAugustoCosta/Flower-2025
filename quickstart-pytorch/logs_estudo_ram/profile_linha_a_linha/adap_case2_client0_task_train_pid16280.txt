@@ -1,0 +1,24 @@
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\task.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+   135   426.47 MiB   426.47 MiB           1   @profile_to_file("task_train")
+   136                                         def train(net, trainloader, epochs, lr, device):
+   137   426.55 MiB     0.08 MiB           1       net.to(device)
+   138   426.55 MiB     0.00 MiB           1       criterion = nn.CrossEntropyLoss().to(device)
+   139   426.55 MiB     0.00 MiB           1       optimizer = torch.optim.SGD(net.parameters(), lr=lr, momentum=0.9)
+   140   426.55 MiB     0.00 MiB           1       net.train()
+   141                                         
+   142   426.55 MiB     0.00 MiB           1       running_loss = 0.0
+   143   440.74 MiB     0.00 MiB           2       for _ in range(epochs):
+   144   440.74 MiB     2.05 MiB         189           for images, labels in trainloader:
+   145   440.09 MiB     0.00 MiB         188               images, labels = images.to(device), labels.to(device)
+   146   440.09 MiB     0.00 MiB         188               optimizer.zero_grad()
+   147   440.14 MiB     5.36 MiB         188               loss = criterion(net(images), labels)
+   148   440.74 MiB     6.62 MiB         188               loss.backward()
+   149   440.74 MiB     0.16 MiB         188               optimizer.step()
+   150   440.74 MiB     0.00 MiB         188               running_loss += loss.item()
+   151                                         
+   152   440.74 MiB     0.00 MiB           1       return running_loss / max(len(trainloader) * epochs, 1)
+
+

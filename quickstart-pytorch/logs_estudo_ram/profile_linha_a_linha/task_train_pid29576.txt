@@ -1,0 +1,48 @@
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\task.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+   135   426.65 MiB   426.65 MiB           1   @profile_to_file("task_train")
+   136                                         def train(net, trainloader, epochs, lr, device):
+   137   426.73 MiB     0.08 MiB           1       net.to(device)
+   138   426.73 MiB     0.00 MiB           1       criterion = nn.CrossEntropyLoss().to(device)
+   139   426.73 MiB     0.00 MiB           1       optimizer = torch.optim.SGD(net.parameters(), lr=lr, momentum=0.9)
+   140   426.73 MiB     0.00 MiB           1       net.train()
+   141                                         
+   142   426.73 MiB     0.00 MiB           1       running_loss = 0.0
+   143   442.54 MiB    -0.41 MiB           2       for _ in range(epochs):
+   144   442.95 MiB  -329.31 MiB        1650           for images, labels in trainloader:
+   145   442.95 MiB  -333.13 MiB        1649               images, labels = images.to(device), labels.to(device)
+   146   442.95 MiB  -333.12 MiB        1649               optimizer.zero_grad()
+   147   442.95 MiB  -326.68 MiB        1649               loss = criterion(net(images), labels)
+   148   442.95 MiB  -321.66 MiB        1649               loss.backward()
+   149   442.95 MiB  -328.27 MiB        1649               optimizer.step()
+   150   442.95 MiB  -328.48 MiB        1649               running_loss += loss.item()
+   151                                         
+   152   442.54 MiB     0.00 MiB           1       return running_loss / max(len(trainloader) * epochs, 1)
+
+
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\task.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+   135   440.13 MiB   440.13 MiB           1   @profile_to_file("task_train")
+   136                                         def train(net, trainloader, epochs, lr, device):
+   137   440.13 MiB     0.00 MiB           1       net.to(device)
+   138   440.13 MiB     0.00 MiB           1       criterion = nn.CrossEntropyLoss().to(device)
+   139   440.13 MiB     0.00 MiB           1       optimizer = torch.optim.SGD(net.parameters(), lr=lr, momentum=0.9)
+   140   440.13 MiB     0.00 MiB           1       net.train()
+   141                                         
+   142   440.13 MiB     0.00 MiB           1       running_loss = 0.0
+   143   445.77 MiB     0.00 MiB           2       for _ in range(epochs):
+   144   445.77 MiB   -28.39 MiB        1650           for images, labels in trainloader:
+   145   445.77 MiB   -22.15 MiB        1649               images, labels = images.to(device), labels.to(device)
+   146   445.77 MiB   -22.15 MiB        1649               optimizer.zero_grad()
+   147   445.77 MiB   -18.60 MiB        1649               loss = criterion(net(images), labels)
+   148   445.77 MiB    -9.49 MiB        1649               loss.backward()
+   149   445.77 MiB   -20.34 MiB        1649               optimizer.step()
+   150   445.77 MiB   -20.34 MiB        1649               running_loss += loss.item()
+   151                                         
+   152   445.77 MiB     0.00 MiB           1       return running_loss / max(len(trainloader) * epochs, 1)
+
+
