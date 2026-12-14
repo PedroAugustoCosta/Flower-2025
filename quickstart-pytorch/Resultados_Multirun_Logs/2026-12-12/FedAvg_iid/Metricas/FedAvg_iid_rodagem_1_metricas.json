@@ -1,0 +1,77 @@
+{
+  "data": "2026-12-12",
+  "algoritmo": "FedAvg",
+  "distribuicao": "iid",
+  "execucao": 1,
+  "num_rounds": 2,
+  "tempo_total_s": 79.36,
+  "accuracy_global_final": 0.9628,
+  "accuracy_global_max": 0.9628,
+  "media_geral_ram_python_mb": 2221.77,
+  "media_geral_ram_memprof_peak_mb": 443.17,
+  "rounds": [
+    0,
+    1,
+    2
+  ],
+  "accuracy": [
+    0.1009,
+    0.9276,
+    0.9628
+  ],
+  "loss": [
+    2.308514854576014,
+    0.2479576637520443,
+    0.11388082058416514
+  ],
+  "detalhes_rodadas": [
+    {
+      "data": "2026-12-12",
+      "algoritmo": "FedAvg",
+      "distribuicao": "iid",
+      "execucao": 1,
+      "round": 0,
+      "accuracy_global": 0.1009,
+      "loss_global": 2.308514854576014,
+      "eval_acc_clientes": null,
+      "eval_loss_clientes": null,
+      "train_loss_clientes": null,
+      "media_ram_total_python_mb": null,
+      "media_ram_memprof_peak_mb": null,
+      "tempo_rodada_s": null,
+      "tempo_acumulado_s": null
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "FedAvg",
+      "distribuicao": "iid",
+      "execucao": 1,
+      "round": 1,
+      "accuracy_global": 0.9276,
+      "loss_global": 0.2479576637520443,
+      "eval_acc_clientes": 0.9146666666666667,
+      "eval_loss_clientes": 0.28509985777108293,
+      "train_loss_clientes": 1.1637494157051902,
+      "media_ram_total_python_mb": 2220.27,
+      "media_ram_memprof_peak_mb": 442.48,
+      "tempo_rodada_s": 35.87,
+      "tempo_acumulado_s": 35.87
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "FedAvg",
+      "distribuicao": "iid",
+      "execucao": 1,
+      "round": 2,
+      "accuracy_global": 0.9628,
+      "loss_global": 0.11388082058416514,
+      "eval_acc_clientes": 0.9588333333333334,
+      "eval_loss_clientes": 0.13548891311511396,
+      "train_loss_clientes": 0.2546821457554294,
+      "media_ram_total_python_mb": 2223.26,
+      "media_ram_memprof_peak_mb": 443.85,
+      "tempo_rodada_s": 24.31,
+      "tempo_acumulado_s": 60.17
+    }
+  ]
+}

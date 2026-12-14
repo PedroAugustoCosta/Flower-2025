@@ -1,0 +1,77 @@
+{
+  "data": "2026-12-12",
+  "algoritmo": "AlgoritmoFedADAP",
+  "distribuicao": "iid",
+  "execucao": 1,
+  "num_rounds": 2,
+  "tempo_total_s": 62.52,
+  "accuracy_global_final": 0.9623,
+  "accuracy_global_max": 0.9623,
+  "media_geral_ram_python_mb": 2218.85,
+  "media_geral_ram_memprof_peak_mb": 443.69,
+  "rounds": [
+    0,
+    1,
+    2
+  ],
+  "accuracy": [
+    0.1019,
+    0.9311,
+    0.9623
+  ],
+  "loss": [
+    2.3031338679639597,
+    0.22931326576803304,
+    0.1138281574313635
+  ],
+  "detalhes_rodadas": [
+    {
+      "data": "2026-12-12",
+      "algoritmo": "AlgoritmoFedADAP",
+      "distribuicao": "iid",
+      "execucao": 1,
+      "round": 0,
+      "accuracy_global": 0.1019,
+      "loss_global": 2.3031338679639597,
+      "eval_acc_clientes": null,
+      "eval_loss_clientes": null,
+      "train_loss_clientes": null,
+      "media_ram_total_python_mb": null,
+      "media_ram_memprof_peak_mb": null,
+      "tempo_rodada_s": null,
+      "tempo_acumulado_s": null
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "AlgoritmoFedADAP",
+      "distribuicao": "iid",
+      "execucao": 1,
+      "round": 1,
+      "accuracy_global": 0.9311,
+      "loss_global": 0.22931326576803304,
+      "eval_acc_clientes": 0.9203333333333333,
+      "eval_loss_clientes": 0.2612857030410516,
+      "train_loss_clientes": 1.0623059072217647,
+      "media_ram_total_python_mb": 2215.62,
+      "media_ram_memprof_peak_mb": 443.03,
+      "tempo_rodada_s": 29.5,
+      "tempo_acumulado_s": 29.5
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "AlgoritmoFedADAP",
+      "distribuicao": "iid",
+      "execucao": 1,
+      "round": 2,
+      "accuracy_global": 0.9623,
+      "loss_global": 0.1138281574313635,
+      "eval_acc_clientes": 0.9578333333333334,
+      "eval_loss_clientes": 0.13434216179149716,
+      "train_loss_clientes": 0.24990152476807315,
+      "media_ram_total_python_mb": 2222.07,
+      "media_ram_memprof_peak_mb": 444.36,
+      "tempo_rodada_s": 19.28,
+      "tempo_acumulado_s": 48.78
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Algoritmo: AlgoritmoFedADAP | Distribuição: feddynamic | Execução: 1
+Tempo Total de Rodagem: 51.73s (0.86 min)
+Acurácia Global Final: 0.6318
+Acurácia Global Máxima: 0.6318

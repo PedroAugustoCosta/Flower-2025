@@ -4,5 +4,4 @@ __pycache__/
 *.pt
 *.pth
 .vscode/
-Resultados_Multirun_Logs/
-logs_estudo_ram/
+

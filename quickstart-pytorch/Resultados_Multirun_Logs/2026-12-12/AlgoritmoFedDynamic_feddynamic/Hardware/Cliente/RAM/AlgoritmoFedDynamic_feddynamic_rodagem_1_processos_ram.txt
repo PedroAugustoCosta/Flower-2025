@@ -1,0 +1,1583 @@
+[2026-12-12 08:23:41] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - ANTES do Treino ===
+Soma Total Python: 4897.48 MB (4.78 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.41 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.18 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   499.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.60 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.91 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.65 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.20 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.90 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.01 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.05 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:41] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - ANTES do Treino ===
+Soma Total Python: 4897.90 MB (4.78 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.41 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.19 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   499.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.60 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.91 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.65 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.31 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.90 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.12 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.70 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.16 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:41] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - ANTES do Treino ===
+Soma Total Python: 4897.48 MB (4.78 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.41 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.18 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   499.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.60 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.91 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.65 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.20 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.90 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.01 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.05 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:41] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - ANTES do Treino ===
+Soma Total Python: 4897.73 MB (4.78 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.41 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.18 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   499.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.60 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.91 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.65 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.23 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.90 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.04 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.70 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.16 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:41] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - ANTES do Treino ===
+Soma Total Python: 4897.93 MB (4.78 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.42 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.19 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   499.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.60 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.91 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.65 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.33 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.90 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.13 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.70 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.16 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:41] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - ANTES do Treino ===
+Soma Total Python: 4896.95 MB (4.78 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.39 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.17 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   499.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.60 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.91 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.52 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.14 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.88 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.94 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.50 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.96 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:41] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - ANTES do Treino ===
+Soma Total Python: 4896.83 MB (4.78 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.39 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.17 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   499.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.60 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.91 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.50 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.12 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.82 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.93 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.48 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.96 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:49] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - DEPOIS do Treino ===
+Soma Total Python: 5237.14 MB (5.11 GB) | Qtd Processos Python: 27
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.55 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.65 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.43 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   501.00 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.30 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.26 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.96 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.07 MB
+PID: 24460    | Processo: python [-c]                                                              | RAM:    58.60 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.56 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26136    | Processo: python [-c]                                                              | RAM:    58.72 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.68 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:41] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - ANTES do Treino ===
+Soma Total Python: 4897.78 MB (4.78 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.41 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.18 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   499.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.60 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.91 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.65 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   420.90 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.06 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   422.70 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   421.16 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:46] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - ANTES do Treino ===
+Soma Total Python: 5042.35 MB (4.92 GB) | Qtd Processos Python: 26
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.65 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.43 MB
+PID: 8932     | Processo: python [-c]                                                              | RAM:    58.93 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   501.00 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.68 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.89 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.81 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.26 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.65 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.07 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.56 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:50] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - DEPOIS do Treino ===
+Soma Total Python: 5118.72 MB (5.00 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.49 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.65 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.43 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   501.22 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.95 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.26 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.31 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.07 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.56 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.40 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:46] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - ANTES do Treino ===
+Soma Total Python: 5042.35 MB (4.92 GB) | Qtd Processos Python: 26
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.14 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.65 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.43 MB
+PID: 8932     | Processo: python [-c]                                                              | RAM:    58.93 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   501.00 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.42 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.68 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.89 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.80 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.95 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.26 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.65 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.07 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.56 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 08:23:50] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - DEPOIS do Treino ===
+Soma Total Python: 5119.37 MB (5.00 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.11 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.49 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.65 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.43 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   501.41 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.32 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.26 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.46 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.11 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.21 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.80 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.05 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   423.26 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.31 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.07 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.41 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   424.56 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.60 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.36 MB
+
+[2026-12-12 10:31:57] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - ANTES do Treino ===
+Soma Total Python: 2065.76 MB (2.02 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   368.16 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   492.19 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.25 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   368.59 MB
+
+[2026-12-12 10:32:02] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - DEPOIS do Treino ===
+Soma Total Python: 2307.74 MB (2.25 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.59 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   492.19 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.31 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.07 MB
+
+[2026-12-12 10:31:57] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - ANTES do Treino ===
+Soma Total Python: 2065.76 MB (2.02 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   368.16 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   492.19 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.25 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   368.59 MB
+
+[2026-12-12 10:32:02] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - DEPOIS do Treino ===
+Soma Total Python: 2308.86 MB (2.25 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.14 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   492.73 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.31 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.09 MB
+
+[2026-12-12 10:32:03] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - ANTES do Treino ===
+Soma Total Python: 2309.84 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.16 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.14 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.31 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.65 MB
+
+[2026-12-12 10:32:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - DEPOIS do Treino ===
+Soma Total Python: 2311.55 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.16 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.14 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.37 MB
+
+[2026-12-12 10:32:03] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - ANTES do Treino ===
+Soma Total Python: 2309.86 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.18 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.14 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.31 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.65 MB
+
+[2026-12-12 10:32:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - DEPOIS do Treino ===
+Soma Total Python: 2311.82 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.41 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.14 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.38 MB
+
+[2026-12-12 10:32:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - ANTES do Treino ===
+Soma Total Python: 2312.02 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.43 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.14 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.57 MB
+
+[2026-12-12 10:32:08] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - DEPOIS do Treino ===
+Soma Total Python: 2319.82 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.36 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.15 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.44 MB
+
+[2026-12-12 10:32:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - ANTES do Treino ===
+Soma Total Python: 2312.04 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.45 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.14 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.57 MB
+
+[2026-12-12 10:32:08] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - DEPOIS do Treino ===
+Soma Total Python: 2320.00 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.53 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.16 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.44 MB
+
+[2026-12-12 10:32:08] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - ANTES do Treino ===
+Soma Total Python: 2320.02 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.53 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.17 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.45 MB
+
+[2026-12-12 10:32:10] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - DEPOIS do Treino ===
+Soma Total Python: 2315.34 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.03 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.17 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.26 MB
+
+[2026-12-12 10:32:08] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - ANTES do Treino ===
+Soma Total Python: 2320.04 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.55 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.17 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.45 MB
+
+[2026-12-12 10:32:10] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - DEPOIS do Treino ===
+Soma Total Python: 2315.36 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.04 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.18 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.26 MB
+
+[2026-12-12 10:32:10] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - ANTES do Treino ===
+Soma Total Python: 2315.58 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.04 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.41 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.26 MB
+
+[2026-12-12 10:32:13] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - DEPOIS do Treino ===
+Soma Total Python: 2315.68 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.32 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.41 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.07 MB
+
+[2026-12-12 10:32:10] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - ANTES do Treino ===
+Soma Total Python: 2315.60 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.64 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.05 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.41 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.26 MB
+
+[2026-12-12 10:32:13] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - DEPOIS do Treino ===
+Soma Total Python: 2315.68 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.89 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.36 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.32 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   493.41 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.52 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.30 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.88 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.44 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.33 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.16 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.07 MB
+
+[2026-12-12 08:23:59] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - ANTES do Treino ===
+Soma Total Python: 5444.86 MB (5.32 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.41 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.62 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.44 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.07 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.22 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.48 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 08:24:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - DEPOIS do Treino ===
+Soma Total Python: 5475.49 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.36 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.79 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.59 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   497.00 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.91 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.57 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.78 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:21] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - ANTES do Treino ===
+Soma Total Python: 2319.62 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.06 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.28 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.12 MB
+
+[2026-12-12 10:32:23] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - DEPOIS do Treino ===
+Soma Total Python: 2315.63 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.95 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.27 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.25 MB
+
+[2026-12-12 08:23:59] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - ANTES do Treino ===
+Soma Total Python: 5444.87 MB (5.32 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.41 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.62 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.45 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.07 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.22 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.48 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 08:24:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - DEPOIS do Treino ===
+Soma Total Python: 5474.45 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.36 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.77 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.59 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.79 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.91 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.32 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.60 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:21] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - ANTES do Treino ===
+Soma Total Python: 2319.62 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.06 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.28 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.12 MB
+
+[2026-12-12 10:32:23] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - DEPOIS do Treino ===
+Soma Total Python: 2315.52 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.95 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.27 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.14 MB
+
+[2026-12-12 08:23:59] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - ANTES do Treino ===
+Soma Total Python: 5444.87 MB (5.32 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.41 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.62 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.45 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.07 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.22 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.48 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 08:24:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - DEPOIS do Treino ===
+Soma Total Python: 5475.05 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.36 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.79 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.59 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   497.00 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.91 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.32 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.60 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:23] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - ANTES do Treino ===
+Soma Total Python: 2315.64 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.96 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.27 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.25 MB
+
+[2026-12-12 10:32:25] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - DEPOIS do Treino ===
+Soma Total Python: 2316.46 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.39 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.28 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.62 MB
+
+[2026-12-12 08:23:59] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - ANTES do Treino ===
+Soma Total Python: 5444.87 MB (5.32 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.41 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.62 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.45 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.07 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.22 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.48 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 08:24:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - DEPOIS do Treino ===
+Soma Total Python: 5475.66 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.36 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.79 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.59 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   497.00 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.09 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.57 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.78 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:23] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - ANTES do Treino ===
+Soma Total Python: 2315.65 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.96 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.27 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.25 MB
+
+[2026-12-12 10:32:25] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - DEPOIS do Treino ===
+Soma Total Python: 2316.46 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.39 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.28 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.63 MB
+
+[2026-12-12 08:23:59] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - ANTES do Treino ===
+Soma Total Python: 5444.87 MB (5.32 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.41 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.62 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.45 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.07 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.22 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.48 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 08:24:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - DEPOIS do Treino ===
+Soma Total Python: 5474.68 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.36 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.77 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.59 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   497.00 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.91 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.32 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.60 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:25] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - ANTES do Treino ===
+Soma Total Python: 2316.47 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.40 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.28 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.63 MB
+
+[2026-12-12 10:32:27] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - DEPOIS do Treino ===
+Soma Total Python: 2321.84 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.82 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.24 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.62 MB
+
+[2026-12-12 08:23:59] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - ANTES do Treino ===
+Soma Total Python: 5444.87 MB (5.32 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.41 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.62 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.45 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.07 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.22 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.48 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:25] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - ANTES do Treino ===
+Soma Total Python: 2316.47 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.40 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.28 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.21 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.63 MB
+
+[2026-12-12 10:32:27] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - DEPOIS do Treino ===
+Soma Total Python: 2321.88 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.82 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.28 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.62 MB
+
+[2026-12-12 08:23:59] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - ANTES do Treino ===
+Soma Total Python: 5444.87 MB (5.32 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.41 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.62 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.45 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.07 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.22 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.48 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:27] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - ANTES do Treino ===
+Soma Total Python: 2321.85 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.82 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.24 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.62 MB
+
+[2026-12-12 10:32:29] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - DEPOIS do Treino ===
+Soma Total Python: 2321.30 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.64 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.24 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.25 MB
+
+[2026-12-12 08:23:59] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - ANTES do Treino ===
+Soma Total Python: 5444.86 MB (5.32 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.41 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.62 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.44 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.56 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.54 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.07 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   491.22 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.48 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.64 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.38 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 08:24:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - DEPOIS do Treino ===
+Soma Total Python: 5475.05 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.36 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.79 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   503.91 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.59 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   497.00 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   493.91 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.32 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.60 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:27] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - ANTES do Treino ===
+Soma Total Python: 2321.85 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.82 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.36 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.24 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.62 MB
+
+[2026-12-12 10:32:29] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - DEPOIS do Treino ===
+Soma Total Python: 2321.32 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.64 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.38 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.24 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.25 MB
+
+[2026-12-12 08:24:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - ANTES do Treino ===
+Soma Total Python: 5477.22 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.97 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.05 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   504.61 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.59 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   497.00 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.09 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.57 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.78 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 08:24:08] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - DEPOIS do Treino ===
+Soma Total Python: 5476.99 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.13 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.05 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   504.61 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.58 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.62 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.09 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.57 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.78 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:29] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - ANTES do Treino ===
+Soma Total Python: 2321.87 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.65 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.75 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.24 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.43 MB
+
+[2026-12-12 10:32:31] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - DEPOIS do Treino ===
+Soma Total Python: 2316.80 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.63 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.31 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.75 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.24 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.71 MB
+
+[2026-12-12 08:24:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - ANTES do Treino ===
+Soma Total Python: 5477.22 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.97 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.05 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   504.61 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.59 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   497.00 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.09 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.57 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.78 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 08:24:09] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - DEPOIS do Treino ===
+Soma Total Python: 5477.22 MB (5.35 GB) | Qtd Processos Python: 25
+---------------------------------------------------------------------------------------------------------
+PID: 2648     | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.14 MB
+PID: 2900     | Processo: python [flwr.exe]                                                        | RAM:    84.42 MB
+PID: 5016     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.13 MB
+PID: 6124     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.05 MB
+PID: 8956     | Processo: python [flwr-simulation.exe]                                             | RAM:   504.61 MB
+PID: 11760    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.35 MB
+PID: 17076    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.30 MB
+PID: 18168    | Processo: python [Ray_Engine: -u]                                                  | RAM:    68.48 MB
+PID: 18844    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.49 MB
+PID: 20808    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:    60.58 MB
+PID: 21248    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.16 MB
+PID: 21356    | Processo: python [flower-superexec.exe]                                            | RAM:    29.86 MB
+PID: 21484    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.85 MB
+PID: 21884    | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    89.98 MB
+PID: 22712    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.38 MB
+PID: 22720    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.84 MB
+PID: 22896    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.09 MB
+PID: 23064    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   487.25 MB
+PID: 23376    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   494.09 MB
+PID: 24044    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   496.57 MB
+PID: 24808    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.44 MB
+PID: 25052    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   488.65 MB
+PID: 25852    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.33 MB
+PID: 26432    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   492.78 MB
+PID: 26564    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.40 MB
+
+[2026-12-12 10:32:29] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - ANTES do Treino ===
+Soma Total Python: 2321.89 MB (2.27 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.65 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   495.67 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.75 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.24 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.43 MB
+
+[2026-12-12 10:32:31] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - DEPOIS do Treino ===
+Soma Total Python: 2316.80 MB (2.26 GB) | Qtd Processos Python: 13
+---------------------------------------------------------------------------------------------------------
+PID: 9048     | Processo: python [flwr.exe]                                                        | RAM:    84.83 MB
+PID: 9152     | Processo: python [flower-superexec.exe]                                            | RAM:   113.63 MB
+PID: 9572     | Processo: python [Ray_Engine: dashboard.py]                                        | RAM:    91.39 MB
+PID: 9708     | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   490.31 MB
+PID: 10788    | Processo: python [flwr-simulation.exe]                                             | RAM:   499.75 MB
+PID: 17036    | Processo: python [Ray_Engine: -u]                                                  | RAM:    87.57 MB
+PID: 18372    | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]             | RAM:   135.24 MB
+PID: 19728    | Processo: python [Ray_Engine: -u]                                                  | RAM:    73.91 MB
+PID: 22176    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.48 MB
+PID: 22752    | Processo: python [Ray_Engine: -u]                                                  | RAM:    64.36 MB
+PID: 23920    | Processo: python [Ray_Engine: setup_worker.py]                                     | RAM:    58.39 MB
+PID: 24824    | Processo: python [Ray_Engine: -u]                                                  | RAM:    69.22 MB
+PID: 25884    | Processo: python [Ray_Engine: default_worker.py]                                   | RAM:   489.71 MB
+
