@@ -1,12 +1,14 @@
+import gc
+import tempfile
+from pathlib import Path
+
+from filelock import FileLock
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
 from torch.utils.data import DataLoader, Subset
 from torchvision.datasets import MNIST
 from torchvision.transforms import Compose, Normalize, ToTensor
-from pytorchexample.monitor_ram import profile_to_file
-
-
 
 from pytorchexample.distribuicoes import (
     distribuicao_adap_case1,
@@ -17,8 +19,10 @@ from pytorchexample.distribuicoes import (
     distribuir_non_iid,
     set_seed,
 )
+from pytorchexample.monitor_ram import profile_to_file
 
 _CACHE_PARTICOES = {}
+_LOCK_MNIST = Path(tempfile.gettempdir()) / "flwr_mnist_load.lock"
 
 
 class Net(nn.Module):
@@ -58,37 +62,46 @@ def _obter_particoes(
 ):
     chave = (distribuicao, num_partitions, alpha, bias, seed)
     if chave not in _CACHE_PARTICOES:
-        set_seed(seed)
-        trainset, testset = get_MNIST()
+        with FileLock(str(_LOCK_MNIST)):
+            if chave not in _CACHE_PARTICOES:
+                set_seed(seed)
+                trainset, testset = get_MNIST()
 
-        if distribuicao == "iid":
-            dict_train, dict_val, val_do_treino = distribuicao_iid(
-                trainset, testset, num_clients=num_partitions, seed=seed
-            )
-        elif distribuicao == "dirichlet_fixo":
-            dict_train, dict_val, val_do_treino = distribuir_non_iid(
-                trainset, testset, num_clients=num_partitions, alpha=alpha
-            )
-        elif distribuicao == "feddynamic":
-            dict_train, dict_val, val_do_treino = distribuicao_fedDynamic(
-                trainset, testset, num_clients=num_partitions, bias=bias
-            )
-        elif distribuicao == "adap_case1":
-            dict_train, dict_val, val_do_treino = distribuicao_adap_case1(
-                trainset, testset, num_clients=num_partitions
-            )
-        elif distribuicao == "adap_case2":
-            dict_train, dict_val, val_do_treino = distribuicao_adap_case2(
-                trainset, testset, num_clients=num_partitions
-            )
-        elif distribuicao == "adap_non_iid":
-            dict_train, dict_val, val_do_treino = distribuicao_adap_non_iid(
-                trainset, testset, num_clients=num_partitions
-            )
-        else:
-            raise ValueError(f"Distribuição desconhecida: {distribuicao}")
+                if distribuicao == "iid":
+                    dict_train, dict_val, val_do_treino = distribuicao_iid(
+                        trainset, testset, num_clients=num_partitions, seed=seed
+                    )
+                elif distribuicao == "dirichlet_fixo":
+                    dict_train, dict_val, val_do_treino = distribuir_non_iid(
+                        trainset, testset, num_clients=num_partitions, alpha=alpha
+                    )
+                elif distribuicao == "feddynamic":
+                    dict_train, dict_val, val_do_treino = distribuicao_fedDynamic(
+                        trainset, testset, num_clients=num_partitions, bias=bias
+                    )
+                elif distribuicao == "adap_case1":
+                    dict_train, dict_val, val_do_treino = distribuicao_adap_case1(
+                        trainset, testset, num_clients=num_partitions
+                    )
+                elif distribuicao == "adap_case2":
+                    dict_train, dict_val, val_do_treino = distribuicao_adap_case2(
+                        trainset, testset, num_clients=num_partitions
+                    )
+                elif distribuicao == "adap_non_iid":
+                    dict_train, dict_val, val_do_treino = distribuicao_adap_non_iid(
+                        trainset, testset, num_clients=num_partitions
+                    )
+                else:
+                    raise ValueError(f"Distribuição desconhecida: {distribuicao}")
 
-        _CACHE_PARTICOES[chave] = (trainset, testset, dict_train, dict_val, val_do_treino)
+                _CACHE_PARTICOES[chave] = (
+                    trainset,
+                    testset,
+                    dict_train,
+                    dict_val,
+                    val_do_treino,
+                )
+                gc.collect()
 
     return _CACHE_PARTICOES[chave]
 
@@ -132,6 +145,7 @@ def load_centralized_dataset(batch_size: int = 128):
     _, testset = get_MNIST()
     return DataLoader(testset, batch_size=batch_size, shuffle=False, num_workers=0)
 
+
 @profile_to_file("task_train")
 def train(net, trainloader, epochs, lr, device):
     net.to(device)
@@ -150,6 +164,7 @@ def train(net, trainloader, epochs, lr, device):
             running_loss += loss.item()
 
     return running_loss / max(len(trainloader) * epochs, 1)
+
 
 @profile_to_file("task_test")
 def test(net, testloader, device):

@@ -14,6 +14,7 @@ dependencies = [
     "torchvision==0.25.0",
     "memory-profiler>=0.61.0",
     "psutil>=6.0.0",   
+    "scipy>=1.10.0",
 ]
 
 
@@ -39,3 +40,8 @@ distribuicao = "dirichlet_fixo"
 alpha = 0.5
 bias = 0.7
 seed = 42
+algoritmo = "FedAvg"
+execucao = 1
+taxa-aprendizado-global = 0.01
+alpha-adap = 5.0
+beta = 0.02

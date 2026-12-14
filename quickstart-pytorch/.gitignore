@@ -1,0 +1,8 @@
+﻿
+__pycache__/
+*.pyc
+*.pt
+*.pth
+.vscode/
+Resultados_Multirun_Logs/
+logs_estudo_ram/
