@@ -1,0 +1,4 @@
+Algoritmo: FedAvg | Distribuição: adap_case2 | Execução: 1
+Tempo Total de Rodagem: 70.74s (1.18 min)
+Acurácia Global Final: 0.6799
+Acurácia Global Máxima: 0.6799

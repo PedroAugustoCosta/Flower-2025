@@ -1,0 +1,100 @@
+[2026-12-12 10:34:38] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 0 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 489.46 MB | Média: 457.45 MB | Inicial: 365.65 MB | Final: 486.36 MB | Amostras (0.05s): 158
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:34:38] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 1 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 490.74 MB | Média: 461.26 MB | Inicial: 365.45 MB | Final: 487.70 MB | Amostras (0.05s): 156
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:34:43] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 2 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 493.61 MB | Média: 492.69 MB | Inicial: 488.76 MB | Final: 493.61 MB | Amostras (0.05s): 106
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:34:43] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 3 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.49 MB | Média: 491.18 MB | Inicial: 487.39 MB | Final: 491.49 MB | Amostras (0.05s): 108
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:34:49] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 4 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 494.43 MB | Média: 494.06 MB | Inicial: 494.23 MB | Final: 494.43 MB | Amostras (0.05s): 104
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:34:49] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 5 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.67 MB | Média: 491.25 MB | Inicial: 491.65 MB | Final: 488.57 MB | Amostras (0.05s): 105
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:34:55] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 6 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 494.66 MB | Média: 494.14 MB | Inicial: 494.50 MB | Final: 494.66 MB | Amostras (0.05s): 106
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:34:53] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 7 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.66 MB | Média: 490.60 MB | Inicial: 488.74 MB | Final: 488.96 MB | Amostras (0.05s): 66
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:34:58] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 8 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 493.77 MB | Média: 493.16 MB | Inicial: 489.56 MB | Final: 493.77 MB | Amostras (0.05s): 90
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:04] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 9 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.67 MB | Média: 495.34 MB | Inicial: 495.06 MB | Final: 495.67 MB | Amostras (0.05s): 165
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:17] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 0 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 494.25 MB | Média: 493.88 MB | Inicial: 491.07 MB | Final: 494.25 MB | Amostras (0.05s): 74
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:17] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 1 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 496.35 MB | Média: 496.09 MB | Inicial: 492.58 MB | Final: 496.35 MB | Amostras (0.05s): 74
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:21] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 2 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 496.53 MB | Média: 495.83 MB | Inicial: 496.51 MB | Final: 495.96 MB | Amostras (0.05s): 73
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:21] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 3 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 494.57 MB | Média: 494.18 MB | Inicial: 494.42 MB | Final: 494.56 MB | Amostras (0.05s): 74
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:25] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 4 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 496.25 MB | Média: 495.79 MB | Inicial: 495.95 MB | Final: 496.25 MB | Amostras (0.05s): 74
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:25] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 5 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 494.57 MB | Média: 494.51 MB | Inicial: 494.55 MB | Final: 494.56 MB | Amostras (0.05s): 74
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:29] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 6 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 496.25 MB | Média: 495.84 MB | Inicial: 496.23 MB | Final: 496.03 MB | Amostras (0.05s): 74
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:27] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 7 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 494.57 MB | Média: 493.98 MB | Inicial: 494.55 MB | Final: 494.33 MB | Amostras (0.05s): 47
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:31] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 8 - memory_usage ===
+PID: 14464    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 494.34 MB | Média: 493.57 MB | Inicial: 494.32 MB | Final: 493.88 MB | Amostras (0.05s): 64
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:35:35] === Algoritmo: AlgoritmoFedDynamic | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 9 - memory_usage ===
+PID: 20632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 496.41 MB | Média: 496.32 MB | Inicial: 496.02 MB | Final: 496.40 MB | Amostras (0.05s): 113
+---------------------------------------------------------------------------------------------------------
+

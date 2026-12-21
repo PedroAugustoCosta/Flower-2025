@@ -1,0 +1,600 @@
+[2026-12-12 07:28:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - memory_usage ===
+PID: 24632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 441.09 MB | Média: 434.14 MB | Inicial: 368.77 MB | Final: 437.15 MB | Amostras (0.05s): 42
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:28:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - memory_usage ===
+PID: 11168    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 453.83 MB | Média: 434.74 MB | Inicial: 368.85 MB | Final: 437.37 MB | Amostras (0.05s): 42
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:28:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - memory_usage ===
+PID: 6988     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 449.45 MB | Média: 434.66 MB | Inicial: 368.88 MB | Final: 439.15 MB | Amostras (0.05s): 42
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:28:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - memory_usage ===
+PID: 11576    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 447.85 MB | Média: 434.12 MB | Inicial: 369.06 MB | Final: 436.91 MB | Amostras (0.05s): 42
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:28:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - memory_usage ===
+PID: 12488    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 461.00 MB | Média: 435.70 MB | Inicial: 369.43 MB | Final: 440.84 MB | Amostras (0.05s): 42
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:28:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - memory_usage ===
+PID: 20880    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 452.47 MB | Média: 434.71 MB | Inicial: 369.35 MB | Final: 440.06 MB | Amostras (0.05s): 40
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:28:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - memory_usage ===
+PID: 22340    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 452.87 MB | Média: 434.29 MB | Inicial: 368.66 MB | Final: 435.83 MB | Amostras (0.05s): 42
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:28:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - memory_usage ===
+PID: 24428    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 440.02 MB | Média: 433.93 MB | Inicial: 369.82 MB | Final: 436.40 MB | Amostras (0.05s): 42
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:28:54] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - memory_usage ===
+PID: 20880    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.43 MB | Média: 443.27 MB | Inicial: 441.49 MB | Final: 443.43 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:28:54] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - memory_usage ===
+PID: 11576    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.09 MB | Média: 442.66 MB | Inicial: 438.28 MB | Final: 443.09 MB | Amostras (0.05s): 29
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - memory_usage ===
+PID: 24428    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.56 MB | Média: 443.87 MB | Inicial: 441.18 MB | Final: 444.56 MB | Amostras (0.05s): 37
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - memory_usage ===
+PID: 11168    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.86 MB | Média: 443.12 MB | Inicial: 440.81 MB | Final: 443.86 MB | Amostras (0.05s): 36
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - memory_usage ===
+PID: 22340    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.91 MB | Média: 442.75 MB | Inicial: 438.99 MB | Final: 443.91 MB | Amostras (0.05s): 37
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - memory_usage ===
+PID: 6988     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.40 MB | Média: 442.33 MB | Inicial: 438.48 MB | Final: 443.40 MB | Amostras (0.05s): 37
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - memory_usage ===
+PID: 20880    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.22 MB | Média: 443.36 MB | Inicial: 440.03 MB | Final: 445.22 MB | Amostras (0.05s): 37
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - memory_usage ===
+PID: 11576    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.25 MB | Média: 442.99 MB | Inicial: 440.98 MB | Final: 444.25 MB | Amostras (0.05s): 37
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - memory_usage ===
+PID: 24632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.31 MB | Média: 442.73 MB | Inicial: 441.86 MB | Final: 443.31 MB | Amostras (0.05s): 36
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - memory_usage ===
+PID: 12488    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.96 MB | Média: 443.32 MB | Inicial: 441.40 MB | Final: 443.96 MB | Amostras (0.05s): 35
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - memory_usage ===
+PID: 12488    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 446.25 MB | Média: 445.45 MB | Inicial: 444.84 MB | Final: 446.25 MB | Amostras (0.05s): 29
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - memory_usage ===
+PID: 24632    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.72 MB | Média: 444.59 MB | Inicial: 444.34 MB | Final: 445.72 MB | Amostras (0.05s): 29
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:16] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - memory_usage ===
+PID: 21424    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 493.02 MB | Média: 487.45 MB | Inicial: 422.09 MB | Final: 493.02 MB | Amostras (0.05s): 37
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:16] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - memory_usage ===
+PID: 4116     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.61 MB | Média: 485.53 MB | Inicial: 421.97 MB | Final: 491.61 MB | Amostras (0.05s): 38
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:16] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - memory_usage ===
+PID: 24500    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.34 MB | Média: 485.58 MB | Inicial: 421.09 MB | Final: 491.34 MB | Amostras (0.05s): 38
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:16] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - memory_usage ===
+PID: 24612    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.89 MB | Média: 485.82 MB | Inicial: 421.81 MB | Final: 491.89 MB | Amostras (0.05s): 36
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:16] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - memory_usage ===
+PID: 20968    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 492.29 MB | Média: 486.46 MB | Inicial: 422.86 MB | Final: 492.29 MB | Amostras (0.05s): 37
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:16] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - memory_usage ===
+PID: 23564    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 493.26 MB | Média: 487.21 MB | Inicial: 422.18 MB | Final: 493.26 MB | Amostras (0.05s): 36
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:16] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - memory_usage ===
+PID: 14048    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 493.23 MB | Média: 486.52 MB | Inicial: 422.30 MB | Final: 493.23 MB | Amostras (0.05s): 37
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:16] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - memory_usage ===
+PID: 11664    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.50 MB | Média: 485.87 MB | Inicial: 421.94 MB | Final: 491.50 MB | Amostras (0.05s): 38
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:19] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - memory_usage ===
+PID: 23564    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.43 MB | Média: 495.34 MB | Inicial: 494.48 MB | Final: 495.43 MB | Amostras (0.05s): 28
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:19] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - memory_usage ===
+PID: 20968    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.48 MB | Média: 495.04 MB | Inicial: 493.71 MB | Final: 495.33 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:32] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - memory_usage ===
+PID: 20968    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 497.01 MB | Média: 496.50 MB | Inicial: 493.68 MB | Final: 497.01 MB | Amostras (0.05s): 34
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:32] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - memory_usage ===
+PID: 24500    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 494.53 MB | Média: 493.84 MB | Inicial: 492.07 MB | Final: 494.53 MB | Amostras (0.05s): 34
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:32] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - memory_usage ===
+PID: 11664    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.74 MB | Média: 495.00 MB | Inicial: 492.00 MB | Final: 495.74 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:32] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - memory_usage ===
+PID: 21424    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.71 MB | Média: 494.92 MB | Inicial: 495.71 MB | Final: 495.08 MB | Amostras (0.05s): 34
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:32] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - memory_usage ===
+PID: 23564    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 496.85 MB | Média: 495.44 MB | Inicial: 496.85 MB | Final: 496.16 MB | Amostras (0.05s): 34
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:32] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - memory_usage ===
+PID: 24612    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.18 MB | Média: 495.05 MB | Inicial: 494.62 MB | Final: 495.10 MB | Amostras (0.05s): 35
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:32] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - memory_usage ===
+PID: 14048    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.53 MB | Média: 494.35 MB | Inicial: 495.53 MB | Final: 494.91 MB | Amostras (0.05s): 35
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:32] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - memory_usage ===
+PID: 4116     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.58 MB | Média: 495.25 MB | Inicial: 495.00 MB | Final: 495.52 MB | Amostras (0.05s): 35
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:35] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - memory_usage ===
+PID: 11664    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 497.09 MB | Média: 496.78 MB | Inicial: 496.63 MB | Final: 497.09 MB | Amostras (0.05s): 26
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:53:35] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - memory_usage ===
+PID: 24500    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 496.28 MB | Média: 495.80 MB | Inicial: 495.31 MB | Final: 496.28 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - memory_usage ===
+PID: 23424    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 513.33 MB | Média: 488.77 MB | Inicial: 421.89 MB | Final: 492.00 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - memory_usage ===
+PID: 24272    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.43 MB | Média: 487.17 MB | Inicial: 421.81 MB | Final: 491.43 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - memory_usage ===
+PID: 24428    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 513.00 MB | Média: 488.28 MB | Inicial: 421.53 MB | Final: 491.16 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - memory_usage ===
+PID: 7620     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 492.21 MB | Média: 487.15 MB | Inicial: 421.85 MB | Final: 492.21 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - memory_usage ===
+PID: 26388    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 493.36 MB | Média: 488.67 MB | Inicial: 422.25 MB | Final: 493.36 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - memory_usage ===
+PID: 22840    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.30 MB | Média: 486.82 MB | Inicial: 421.82 MB | Final: 491.30 MB | Amostras (0.05s): 34
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - memory_usage ===
+PID: 19520    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 493.24 MB | Média: 488.30 MB | Inicial: 422.35 MB | Final: 493.24 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - memory_usage ===
+PID: 22944    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 491.76 MB | Média: 487.45 MB | Inicial: 422.01 MB | Final: 491.76 MB | Amostras (0.05s): 34
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:54] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - memory_usage ===
+PID: 24428    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 493.33 MB | Média: 493.24 MB | Inicial: 492.33 MB | Final: 493.32 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:38:54] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - memory_usage ===
+PID: 24272    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 493.75 MB | Média: 493.61 MB | Inicial: 492.70 MB | Final: 493.75 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:04] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - memory_usage ===
+PID: 7620     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.77 MB | Média: 495.18 MB | Inicial: 493.24 MB | Final: 495.77 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:04] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - memory_usage ===
+PID: 22840    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 496.18 MB | Média: 495.69 MB | Inicial: 492.83 MB | Final: 496.18 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:04] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - memory_usage ===
+PID: 22944    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 494.73 MB | Média: 494.28 MB | Inicial: 494.34 MB | Final: 494.73 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:04] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - memory_usage ===
+PID: 24272    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.64 MB | Média: 494.37 MB | Inicial: 495.61 MB | Final: 495.63 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:04] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - memory_usage ===
+PID: 19520    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.78 MB | Média: 495.06 MB | Inicial: 495.78 MB | Final: 495.71 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:04] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - memory_usage ===
+PID: 26388    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.64 MB | Média: 494.87 MB | Inicial: 495.64 MB | Final: 495.01 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:04] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - memory_usage ===
+PID: 24428    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.94 MB | Média: 494.49 MB | Inicial: 495.65 MB | Final: 495.94 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:04] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - memory_usage ===
+PID: 23424    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 495.61 MB | Média: 495.23 MB | Inicial: 494.73 MB | Final: 495.60 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:05] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - memory_usage ===
+PID: 7620     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 496.94 MB | Média: 496.63 MB | Inicial: 496.04 MB | Final: 496.93 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 08:39:05] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - memory_usage ===
+PID: 24428    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 497.26 MB | Média: 496.94 MB | Inicial: 496.22 MB | Final: 497.26 MB | Amostras (0.05s): 22
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:00] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - memory_usage ===
+PID: 5600     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 440.58 MB | Média: 435.97 MB | Inicial: 369.85 MB | Final: 440.58 MB | Amostras (0.05s): 32
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:00] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - memory_usage ===
+PID: 17928    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 439.57 MB | Média: 434.89 MB | Inicial: 369.30 MB | Final: 439.57 MB | Amostras (0.05s): 32
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:00] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - memory_usage ===
+PID: 26440    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 439.19 MB | Média: 434.52 MB | Inicial: 369.06 MB | Final: 439.19 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:00] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - memory_usage ===
+PID: 440      | Processo: python [Ray_Engine: default_worker.py]
+Pico: 460.47 MB | Média: 436.35 MB | Inicial: 369.09 MB | Final: 439.27 MB | Amostras (0.05s): 32
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:00] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - memory_usage ===
+PID: 13596    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 439.95 MB | Média: 435.70 MB | Inicial: 368.56 MB | Final: 439.95 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:00] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - memory_usage ===
+PID: 21272    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 460.15 MB | Média: 436.94 MB | Inicial: 368.78 MB | Final: 439.83 MB | Amostras (0.05s): 34
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:00] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - memory_usage ===
+PID: 18536    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 439.03 MB | Média: 434.82 MB | Inicial: 369.03 MB | Final: 439.03 MB | Amostras (0.05s): 34
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:00] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - memory_usage ===
+PID: 18504    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 460.73 MB | Média: 436.61 MB | Inicial: 369.23 MB | Final: 439.55 MB | Amostras (0.05s): 33
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:01] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - memory_usage ===
+PID: 5600     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.74 MB | Média: 442.63 MB | Inicial: 441.72 MB | Final: 442.74 MB | Amostras (0.05s): 25
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:01] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - memory_usage ===
+PID: 17928    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.29 MB | Média: 442.15 MB | Inicial: 440.82 MB | Final: 442.29 MB | Amostras (0.05s): 25
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - memory_usage ===
+PID: 26440    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.92 MB | Média: 443.12 MB | Inicial: 440.53 MB | Final: 443.92 MB | Amostras (0.05s): 31
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - memory_usage ===
+PID: 5600     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.28 MB | Média: 443.64 MB | Inicial: 440.89 MB | Final: 444.28 MB | Amostras (0.05s): 29
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - memory_usage ===
+PID: 13596    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.56 MB | Média: 441.87 MB | Inicial: 442.56 MB | Final: 442.23 MB | Amostras (0.05s): 32
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - memory_usage ===
+PID: 18536    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.08 MB | Média: 442.40 MB | Inicial: 441.79 MB | Final: 443.08 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - memory_usage ===
+PID: 18504    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.06 MB | Média: 442.36 MB | Inicial: 442.19 MB | Final: 443.06 MB | Amostras (0.05s): 31
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - memory_usage ===
+PID: 21272    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.45 MB | Média: 441.82 MB | Inicial: 442.29 MB | Final: 442.45 MB | Amostras (0.05s): 31
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - memory_usage ===
+PID: 17928    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.43 MB | Média: 443.82 MB | Inicial: 444.40 MB | Final: 444.43 MB | Amostras (0.05s): 29
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - memory_usage ===
+PID: 440      | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.18 MB | Média: 442.03 MB | Inicial: 442.19 MB | Final: 443.18 MB | Amostras (0.05s): 30
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:13] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - memory_usage ===
+PID: 17928    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.70 MB | Média: 445.35 MB | Inicial: 445.19 MB | Final: 445.70 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:29:13] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - memory_usage ===
+PID: 5600     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.38 MB | Média: 445.11 MB | Inicial: 445.18 MB | Final: 445.32 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:46] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 438.96 MB | Média: 435.12 MB | Inicial: 369.36 MB | Final: 438.96 MB | Amostras (0.05s): 28
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:47] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 439.45 MB | Média: 428.53 MB | Inicial: 369.36 MB | Final: 439.45 MB | Amostras (0.05s): 31
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:48] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.20 MB | Média: 442.03 MB | Inicial: 440.05 MB | Final: 442.20 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:48] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 441.92 MB | Média: 441.80 MB | Inicial: 440.69 MB | Final: 441.92 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.91 MB | Média: 442.00 MB | Inicial: 442.39 MB | Final: 442.18 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:50] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.64 MB | Média: 442.62 MB | Inicial: 442.21 MB | Final: 442.64 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.81 MB | Média: 442.53 MB | Inicial: 442.48 MB | Final: 442.72 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:52] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.89 MB | Média: 442.45 MB | Inicial: 442.86 MB | Final: 442.45 MB | Amostras (0.05s): 26
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:54] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.88 MB | Média: 442.49 MB | Inicial: 442.75 MB | Final: 442.74 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:40:54] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.44 MB | Média: 443.33 MB | Inicial: 442.49 MB | Final: 443.44 MB | Amostras (0.05s): 25
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:05] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.29 MB | Média: 443.63 MB | Inicial: 440.79 MB | Final: 444.29 MB | Amostras (0.05s): 24
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:05] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.59 MB | Média: 443.85 MB | Inicial: 441.04 MB | Final: 444.59 MB | Amostras (0.05s): 24
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.84 MB | Média: 444.82 MB | Inicial: 444.66 MB | Final: 444.83 MB | Amostras (0.05s): 28
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:07] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.47 MB | Média: 445.43 MB | Inicial: 444.91 MB | Final: 445.47 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:09] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.49 MB | Média: 444.92 MB | Inicial: 445.47 MB | Final: 444.92 MB | Amostras (0.05s): 28
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:09] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.97 MB | Média: 444.01 MB | Inicial: 444.83 MB | Final: 442.97 MB | Amostras (0.05s): 28
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.33 MB | Média: 444.82 MB | Inicial: 444.92 MB | Final: 444.94 MB | Amostras (0.05s): 28
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.68 MB | Média: 443.58 MB | Inicial: 442.96 MB | Final: 443.66 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:13] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - memory_usage ===
+PID: 16636    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.14 MB | Média: 445.14 MB | Inicial: 444.94 MB | Final: 445.14 MB | Amostras (0.05s): 29
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 09:41:13] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - memory_usage ===
+PID: 23852    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.02 MB | Média: 444.23 MB | Inicial: 443.80 MB | Final: 445.02 MB | Amostras (0.05s): 28
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:10] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 438.93 MB | Média: 434.09 MB | Inicial: 368.58 MB | Final: 438.93 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:10] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 440.20 MB | Média: 427.48 MB | Inicial: 368.96 MB | Final: 440.20 MB | Amostras (0.05s): 27
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 441.54 MB | Média: 441.38 MB | Inicial: 440.09 MB | Final: 441.54 MB | Amostras (0.05s): 21
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:11] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.23 MB | Média: 442.11 MB | Inicial: 441.20 MB | Final: 442.22 MB | Amostras (0.05s): 21
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:12] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.16 MB | Média: 442.12 MB | Inicial: 441.86 MB | Final: 442.16 MB | Amostras (0.05s): 22
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:12] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.09 MB | Média: 443.05 MB | Inicial: 442.52 MB | Final: 443.09 MB | Amostras (0.05s): 22
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:14] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 442.85 MB | Média: 442.73 MB | Inicial: 442.32 MB | Final: 442.84 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:14] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.17 MB | Média: 443.15 MB | Inicial: 443.09 MB | Final: 443.16 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:15] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.25 MB | Média: 443.17 MB | Inicial: 442.86 MB | Final: 443.25 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:15] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.50 MB | Média: 443.49 MB | Inicial: 443.43 MB | Final: 443.50 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:25] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 443.33 MB | Média: 442.82 MB | Inicial: 440.08 MB | Final: 443.33 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:25] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.18 MB | Média: 443.54 MB | Inicial: 440.70 MB | Final: 444.18 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:26] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.61 MB | Média: 444.59 MB | Inicial: 444.45 MB | Final: 444.61 MB | Amostras (0.05s): 22
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:26] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.14 MB | Média: 444.05 MB | Inicial: 443.75 MB | Final: 444.14 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:28] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.74 MB | Média: 444.73 MB | Inicial: 444.59 MB | Final: 444.74 MB | Amostras (0.05s): 22
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:28] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.22 MB | Média: 444.20 MB | Inicial: 444.12 MB | Final: 444.21 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:29] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.87 MB | Média: 444.87 MB | Inicial: 444.80 MB | Final: 444.87 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:29] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.36 MB | Média: 444.35 MB | Inicial: 444.21 MB | Final: 444.35 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:30] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - memory_usage ===
+PID: 8736     | Processo: python [Ray_Engine: default_worker.py]
+Pico: 445.02 MB | Média: 445.00 MB | Inicial: 444.86 MB | Final: 445.01 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 10:01:30] === Algoritmo: FedAvg | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - memory_usage ===
+PID: 12152    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.36 MB | Média: 444.35 MB | Inicial: 444.34 MB | Final: 444.35 MB | Amostras (0.05s): 23
+---------------------------------------------------------------------------------------------------------
+

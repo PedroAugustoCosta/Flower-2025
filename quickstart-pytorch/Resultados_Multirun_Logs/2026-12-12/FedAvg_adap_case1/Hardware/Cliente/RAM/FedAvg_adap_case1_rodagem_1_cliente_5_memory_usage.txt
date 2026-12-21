@@ -1,0 +1,10 @@
+[2026-12-12 07:01:41] === Algoritmo: FedAvg | Dist: adap_case1 | Execução: 1 | Round 1 | Cliente 5 - memory_usage ===
+PID: 21296    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 441.18 MB | Média: 439.63 MB | Inicial: 426.80 MB | Final: 441.18 MB | Amostras (0.05s): 48
+---------------------------------------------------------------------------------------------------------
+
+[2026-12-12 07:01:54] === Algoritmo: FedAvg | Dist: adap_case1 | Execução: 1 | Round 2 | Cliente 5 - memory_usage ===
+PID: 18512    | Processo: python [Ray_Engine: default_worker.py]
+Pico: 444.57 MB | Média: 444.31 MB | Inicial: 442.47 MB | Final: 444.57 MB | Amostras (0.05s): 39
+---------------------------------------------------------------------------------------------------------
+

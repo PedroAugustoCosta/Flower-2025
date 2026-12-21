@@ -1,0 +1,77 @@
+{
+  "data": "2026-12-12",
+  "algoritmo": "FedAvg",
+  "distribuicao": "adap_case1",
+  "execucao": 1,
+  "num_rounds": 2,
+  "tempo_total_s": 71.88,
+  "accuracy_global_final": 0.8099,
+  "accuracy_global_max": 0.8099,
+  "media_geral_ram_python_mb": 2229.8,
+  "media_geral_ram_memprof_peak_mb": 446.08,
+  "rounds": [
+    0,
+    1,
+    2
+  ],
+  "accuracy": [
+    0.1001,
+    0.6104,
+    0.8099
+  ],
+  "loss": [
+    2.310518530350697,
+    1.5804366537287264,
+    1.0733424666561657
+  ],
+  "detalhes_rodadas": [
+    {
+      "data": "2026-12-12",
+      "algoritmo": "FedAvg",
+      "distribuicao": "adap_case1",
+      "execucao": 1,
+      "round": 0,
+      "accuracy_global": 0.1001,
+      "loss_global": 2.310518530350697,
+      "eval_acc_clientes": null,
+      "eval_loss_clientes": null,
+      "train_loss_clientes": null,
+      "media_ram_total_python_mb": null,
+      "media_ram_memprof_peak_mb": null,
+      "tempo_rodada_s": null,
+      "tempo_acumulado_s": null
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "FedAvg",
+      "distribuicao": "adap_case1",
+      "execucao": 1,
+      "round": 1,
+      "accuracy_global": 0.6104,
+      "loss_global": 1.5804366537287264,
+      "eval_acc_clientes": 0.6103999999999999,
+      "eval_loss_clientes": 1.5790377870202068,
+      "train_loss_clientes": 0.5349755990567592,
+      "media_ram_total_python_mb": 2225.45,
+      "media_ram_memprof_peak_mb": 444.26,
+      "tempo_rodada_s": 34.89,
+      "tempo_acumulado_s": 34.89
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "FedAvg",
+      "distribuicao": "adap_case1",
+      "execucao": 1,
+      "round": 2,
+      "accuracy_global": 0.8099,
+      "loss_global": 1.0733424666561657,
+      "eval_acc_clientes": 0.8099,
+      "eval_loss_clientes": 1.0739908924326302,
+      "train_loss_clientes": 0.21025076362691208,
+      "media_ram_total_python_mb": 2234.15,
+      "media_ram_memprof_peak_mb": 447.9,
+      "tempo_rodada_s": 23.28,
+      "tempo_acumulado_s": 58.17
+    }
+  ]
+}

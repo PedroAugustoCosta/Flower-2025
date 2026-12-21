@@ -1,0 +1,5 @@
+[2026-12-12 09:00:09] Round  1 | Clientes:  3 | Média RAM Total Python:  5139.31 MB (5.02 GB) | Média Pico memory_usage:   493.32 MB
+[2026-12-12 10:21:26] Round  1 | Clientes: 10 | Média RAM Total Python:  2212.38 MB (2.16 GB) | Média Pico memory_usage:   444.81 MB
+[2026-12-12 10:21:54] Round  2 | Clientes: 10 | Média RAM Total Python:  2232.09 MB (2.18 GB) | Média Pico memory_usage:   449.37 MB
+---------------------------------------------------------------------------------------------------------
+MÉDIA GERAL (2 rodadas) | RAM Total Python: 2222.24 MB (2.17 GB) | Pico memory_usage: 447.09 MB
