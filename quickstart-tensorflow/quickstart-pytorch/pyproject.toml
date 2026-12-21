@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "quickstart-pytorch"
+version = "1.1.13"
+description = "Federated Learning with PyTorch and Flower (Quickstart Example)"
+license = {file = "LICENSE"}
+dependencies = [
+    "flwr[simulation]>=1.20.0",
+    "torch==2.10.0",
+    "torchvision==0.25.0",
+    "psutil>=6.0.0",
+    "memory-profiler>=0.61.0",
+    "scipy>=1.13.0",
+    "line-profiler>=4.1.0",
+    "nvidia-ml-py>=12.535.0",
+]
+
+
+
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
+
+[tool.flwr.app]
+publisher = "flwrlabs"
+fab-format-version = 1
+flwr-version-target = "1.36.0"
+
+[tool.flwr.app.components]
+serverapp = "pytorchexample.server_app:app"
+clientapp = "pytorchexample.client_app:app"
+
+
+
+[tool.flwr.app.config]
+num-server-rounds = 3
+fraction-train = 1.0
+local-epochs = 1
+lr = 0.01
+batch-size = 32
+distribuicao = "iid"
+alpha = 0.5
+bias = 0.7
+seed = 42
+algoritmo = "FedAvg"
+execucao = 1
+num-classes = 10
+taxa-aprendizado-global = 0.01
+alpha-adap = 5.0
+beta = 0.02
+modo-captura = "ram"
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = [
+    { index = "pytorch-cu128", marker = "sys_platform == 'win32' or sys_platform == 'linux'" },
+]
+torchvision = [
+    { index = "pytorch-cu128", marker = "sys_platform == 'win32' or sys_platform == 'linux'" },
+]

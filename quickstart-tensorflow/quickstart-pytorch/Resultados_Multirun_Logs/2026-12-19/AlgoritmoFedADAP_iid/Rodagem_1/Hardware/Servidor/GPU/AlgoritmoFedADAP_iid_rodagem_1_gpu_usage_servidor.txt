@@ -1,0 +1,4 @@
+[2026-12-19 11:46:06] Round  0 | Servidor (Avaliacao_Global) (PID 18096) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 0.00 / 9.12 / 13.06 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1455.61 MB | Uso GPU: 5.0% | Temp: 53°C
+[2026-12-19 11:46:36] Round  1 | Servidor (Avaliacao_Global) (PID 18096) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 9.12 / 9.12 / 13.06 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1770.87 MB | Uso GPU: 2.0% | Temp: 53°C
+[2026-12-19 11:46:51] Round  2 | Servidor (Avaliacao_Global) (PID 18096) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 9.12 / 9.12 / 13.06 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1777.50 MB | Uso GPU: 3.0% | Temp: 54°C
+[2026-12-19 11:47:06] Round  3 | Servidor (Avaliacao_Global) (PID 18096) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 9.12 / 9.12 / 13.06 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1788.06 MB | Uso GPU: 2.0% | Temp: 54°C

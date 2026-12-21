@@ -1,0 +1,46 @@
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\task.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+   154   438.52 MiB   438.52 MiB           1   @profile_to_file("task_test")
+   155                                         def test(net, testloader, device):
+   156   438.52 MiB     0.00 MiB           1       net.to(device)
+   157   438.52 MiB     0.00 MiB           1       criterion = nn.CrossEntropyLoss()
+   158   438.52 MiB     0.00 MiB           1       correct, loss = 0, 0.0
+   159   438.52 MiB     0.00 MiB           1       net.eval()
+   160                                         
+   161   440.82 MiB     0.00 MiB           2       with torch.no_grad():
+   162   440.82 MiB     0.39 MiB         158           for images, labels in testloader:
+   163   440.79 MiB     0.00 MiB         157               images, labels = images.to(device), labels.to(device)
+   164   440.82 MiB     1.70 MiB         157               outputs = net(images)
+   165   440.82 MiB     0.00 MiB         157               loss += criterion(outputs, labels).item()
+   166   440.82 MiB     0.20 MiB         157               correct += (torch.max(outputs.data, 1)[1] == labels).sum().item()
+   167                                         
+   168   440.82 MiB     0.00 MiB           1       accuracy = correct / len(testloader.dataset)
+   169   440.82 MiB     0.00 MiB           1       loss = loss / max(len(testloader), 1)
+   170   440.82 MiB     0.00 MiB           1       return loss, accuracy
+
+
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\task.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+   154   439.88 MiB   439.88 MiB           1   @profile_to_file("task_test")
+   155                                         def test(net, testloader, device):
+   156   439.88 MiB     0.00 MiB           1       net.to(device)
+   157   439.88 MiB     0.00 MiB           1       criterion = nn.CrossEntropyLoss()
+   158   439.88 MiB     0.00 MiB           1       correct, loss = 0, 0.0
+   159   439.89 MiB     0.00 MiB           1       net.eval()
+   160                                         
+   161   442.21 MiB     0.00 MiB           2       with torch.no_grad():
+   162   442.21 MiB     0.12 MiB         158           for images, labels in testloader:
+   163   442.21 MiB     0.00 MiB         157               images, labels = images.to(device), labels.to(device)
+   164   442.21 MiB     2.19 MiB         157               outputs = net(images)
+   165   442.21 MiB     0.00 MiB         157               loss += criterion(outputs, labels).item()
+   166   442.21 MiB     0.01 MiB         157               correct += (torch.max(outputs.data, 1)[1] == labels).sum().item()
+   167                                         
+   168   442.21 MiB     0.00 MiB           1       accuracy = correct / len(testloader.dataset)
+   169   442.21 MiB     0.00 MiB           1       loss = loss / max(len(testloader), 1)
+   170   442.21 MiB     0.00 MiB           1       return loss, accuracy
+
+

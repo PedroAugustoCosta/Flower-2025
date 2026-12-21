@@ -1,0 +1,54 @@
+Filename: C:\Users\PD\.flwr\apps\flwrlabs.quickstart-pytorch.1.1.13.a87e2f14\pytorchexample\server_app.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    44   362.35 MiB   362.35 MiB           1   @profile_to_file("server_global_evaluate")
+    45                                         def global_evaluate(server_round: int, arrays: ArrayRecord) -> MetricRecord:
+    46   362.54 MiB     0.19 MiB           1       model = Net()
+    47   362.78 MiB     0.24 MiB           1       model.load_state_dict(arrays.to_torch_state_dict())
+    48   362.78 MiB     0.00 MiB           1       device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+    49                                         
+    50   372.19 MiB     9.41 MiB           1       testloader = load_centralized_dataset()
+    51   447.26 MiB    75.07 MiB           2       (loss, accuracy), metricas_ram = executar_com_monitor_ram(
+    52   372.19 MiB     0.00 MiB           1           test, model, testloader, device
+    53                                             )
+    54                                         
+    55   447.26 MiB     0.00 MiB           1       return MetricRecord({"accuracy": accuracy, "loss": loss, **metricas_ram})
+
+
+Filename: C:\Users\PD\.flwr\apps\flwrlabs.quickstart-pytorch.1.1.13.a87e2f14\pytorchexample\server_app.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    44   414.12 MiB   414.12 MiB           1   @profile_to_file("server_global_evaluate")
+    45                                         def global_evaluate(server_round: int, arrays: ArrayRecord) -> MetricRecord:
+    46   414.25 MiB     0.13 MiB           1       model = Net()
+    47   414.25 MiB     0.00 MiB           1       model.load_state_dict(arrays.to_torch_state_dict())
+    48   414.25 MiB     0.00 MiB           1       device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+    49                                         
+    50   422.38 MiB     8.12 MiB           1       testloader = load_centralized_dataset()
+    51   425.84 MiB     3.46 MiB           2       (loss, accuracy), metricas_ram = executar_com_monitor_ram(
+    52   422.38 MiB     0.00 MiB           1           test, model, testloader, device
+    53                                             )
+    54                                         
+    55   425.84 MiB     0.00 MiB           1       return MetricRecord({"accuracy": accuracy, "loss": loss, **metricas_ram})
+
+
+Filename: C:\Users\PD\.flwr\apps\flwrlabs.quickstart-pytorch.1.1.13.a87e2f14\pytorchexample\server_app.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    44   414.81 MiB   414.81 MiB           1   @profile_to_file("server_global_evaluate")
+    45                                         def global_evaluate(server_round: int, arrays: ArrayRecord) -> MetricRecord:
+    46   414.81 MiB     0.00 MiB           1       model = Net()
+    47   414.90 MiB     0.09 MiB           1       model.load_state_dict(arrays.to_torch_state_dict())
+    48   414.90 MiB     0.00 MiB           1       device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+    49                                         
+    50   422.51 MiB     7.61 MiB           1       testloader = load_centralized_dataset()
+    51   426.47 MiB     3.96 MiB           2       (loss, accuracy), metricas_ram = executar_com_monitor_ram(
+    52   422.51 MiB     0.00 MiB           1           test, model, testloader, device
+    53                                             )
+    54                                         
+    55   426.47 MiB     0.00 MiB           1       return MetricRecord({"accuracy": accuracy, "loss": loss, **metricas_ram})
+
+

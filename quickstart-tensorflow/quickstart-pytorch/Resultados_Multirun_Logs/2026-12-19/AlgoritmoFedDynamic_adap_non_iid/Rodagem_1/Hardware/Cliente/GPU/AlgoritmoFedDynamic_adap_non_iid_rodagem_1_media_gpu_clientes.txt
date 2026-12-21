@@ -1,0 +1,5 @@
+[2026-12-19 12:13:49] Round  1 | Clientes: 10 | Média VRAM Pico Alocada:   19.35 MB | Média VRAM Pico Reservada:   24.00 MB | Média Uso GPU:   0.9%
+[2026-12-19 12:14:06] Round  2 | Clientes: 10 | Média VRAM Pico Alocada:   19.35 MB | Média VRAM Pico Reservada:   24.00 MB | Média Uso GPU:   6.2%
+[2026-12-19 12:14:23] Round  3 | Clientes: 10 | Média VRAM Pico Alocada:   19.35 MB | Média VRAM Pico Reservada:   24.00 MB | Média Uso GPU:   9.5%
+--------------------------------------------------------------------------------------------------------------
+MÉDIA GERAL (3 rodadas) | VRAM Pico Alocada: 19.35 MB | VRAM Pico Reservada: 24.00 MB | Uso GPU: 5.5%

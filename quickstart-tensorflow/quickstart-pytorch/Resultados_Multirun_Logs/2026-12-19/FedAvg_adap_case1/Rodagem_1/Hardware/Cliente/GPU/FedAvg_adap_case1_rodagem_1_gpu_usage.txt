@@ -1,0 +1,36 @@
+
+--- Round 1 ---
+[2026-12-19 11:38:49] Round  1 | Cliente 0 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 0.00 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.00 MB | Uso GPU: 10.0% | Temp: 61°C
+[2026-12-19 11:38:49] Round  1 | Cliente 1 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 0.00 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.00 MB | Uso GPU: 10.0% | Temp: 61°C
+[2026-12-19 11:38:51] Round  1 | Cliente 2 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.00 MB | Uso GPU: 6.0% | Temp: 62°C
+[2026-12-19 11:38:51] Round  1 | Cliente 3 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.00 MB | Uso GPU: 6.0% | Temp: 62°C
+[2026-12-19 11:38:53] Round  1 | Cliente 4 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.75 MB | Uso GPU: 13.0% | Temp: 62°C
+[2026-12-19 11:38:53] Round  1 | Cliente 5 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.75 MB | Uso GPU: 4.0% | Temp: 61°C
+[2026-12-19 11:38:55] Round  1 | Cliente 6 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.00 MB | Uso GPU: 8.0% | Temp: 62°C
+[2026-12-19 11:38:55] Round  1 | Cliente 7 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.00 MB | Uso GPU: 8.0% | Temp: 62°C
+[2026-12-19 11:38:57] Round  1 | Cliente 8 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.00 MB | Uso GPU: 17.0% | Temp: 61°C
+[2026-12-19 11:38:58] Round  1 | Cliente 9 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.00 MB | Uso GPU: 4.0% | Temp: 61°C
+
+--- Round 2 ---
+[2026-12-19 11:39:05] Round  2 | Cliente 0 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.31 MB | Uso GPU: 16.0% | Temp: 61°C
+[2026-12-19 11:39:05] Round  2 | Cliente 1 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.31 MB | Uso GPU: 16.0% | Temp: 61°C
+[2026-12-19 11:39:08] Round  2 | Cliente 2 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1822.93 MB | Uso GPU: 9.0% | Temp: 62°C
+[2026-12-19 11:39:08] Round  2 | Cliente 3 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1822.93 MB | Uso GPU: 9.0% | Temp: 62°C
+[2026-12-19 11:39:10] Round  2 | Cliente 4 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1822.93 MB | Uso GPU: 8.0% | Temp: 62°C
+[2026-12-19 11:39:10] Round  2 | Cliente 5 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1822.93 MB | Uso GPU: 8.0% | Temp: 62°C
+[2026-12-19 11:39:12] Round  2 | Cliente 6 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.68 MB | Uso GPU: 3.0% | Temp: 61°C
+[2026-12-19 11:39:11] Round  2 | Cliente 7 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1822.93 MB | Uso GPU: 10.0% | Temp: 62°C
+[2026-12-19 11:39:13] Round  2 | Cliente 8 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.68 MB | Uso GPU: 6.0% | Temp: 62°C
+[2026-12-19 11:39:15] Round  2 | Cliente 9 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1823.37 MB | Uso GPU: 4.0% | Temp: 61°C
+
+--- Round 3 ---
+[2026-12-19 11:39:22] Round  3 | Cliente 0 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1830.68 MB | Uso GPU: 7.0% | Temp: 62°C
+[2026-12-19 11:39:22] Round  3 | Cliente 1 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1830.68 MB | Uso GPU: 7.0% | Temp: 62°C
+[2026-12-19 11:39:25] Round  3 | Cliente 2 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1839.12 MB | Uso GPU: 11.0% | Temp: 63°C
+[2026-12-19 11:39:25] Round  3 | Cliente 3 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1839.12 MB | Uso GPU: 11.0% | Temp: 63°C
+[2026-12-19 11:39:27] Round  3 | Cliente 4 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1839.62 MB | Uso GPU: 12.0% | Temp: 62°C
+[2026-12-19 11:39:27] Round  3 | Cliente 5 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1840.12 MB | Uso GPU: 12.0% | Temp: 62°C
+[2026-12-19 11:39:29] Round  3 | Cliente 6 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1839.37 MB | Uso GPU: 8.0% | Temp: 62°C
+[2026-12-19 11:39:29] Round  3 | Cliente 7 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1839.56 MB | Uso GPU: 12.0% | Temp: 62°C
+[2026-12-19 11:39:31] Round  3 | Cliente 8 (PID 19444) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1839.37 MB | Uso GPU: 11.0% | Temp: 62°C
+[2026-12-19 11:39:33] Round  3 | Cliente 9 (PID 18800) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 17.25 / 17.25 / 19.35 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1839.43 MB | Uso GPU: 7.0% | Temp: 62°C

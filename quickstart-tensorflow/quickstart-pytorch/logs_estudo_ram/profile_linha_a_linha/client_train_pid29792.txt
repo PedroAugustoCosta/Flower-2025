@@ -1,0 +1,56 @@
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\client_app.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    25   368.09 MiB   368.09 MiB           1   @app.train()
+    26                                         @profile_to_file("client_train")
+    27                                         def train(msg: Message, context: Context):
+    28   368.96 MiB     0.87 MiB           1       model = Net()
+    29   369.24 MiB     0.28 MiB           1       model.load_state_dict(msg.content["arrays"].to_torch_state_dict())
+    30   369.24 MiB     0.00 MiB           1       device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+    31                                         
+    32   426.61 MiB    57.38 MiB           1       trainloader, _ = _carregar_dados_cliente(context)
+    33                                         
+    34   442.44 MiB    15.83 MiB           2       train_loss, metricas_ram = executar_com_monitor_ram(
+    35   426.61 MiB     0.00 MiB           1           train_fn,
+    36   426.61 MiB     0.00 MiB           1           model,
+    37   426.61 MiB     0.00 MiB           1           trainloader,
+    38   426.61 MiB     0.00 MiB           1           context.run_config["local-epochs"],
+    39   426.61 MiB     0.00 MiB           1           msg.content["config"]["lr"],
+    40   426.61 MiB     0.00 MiB           1           device,
+    41                                             )
+    42                                         
+    43   442.47 MiB     0.03 MiB           1       model_record = ArrayRecord(model.state_dict())
+    44   442.47 MiB     0.00 MiB           2       metrics = {
+    45   442.47 MiB     0.00 MiB           1           "train_loss": train_loss,
+    46   442.47 MiB     0.00 MiB           1           "num-examples": len(trainloader.dataset),
+    47   442.47 MiB     0.00 MiB           1           **metricas_ram,
+    48                                             }
+    49   442.47 MiB     0.00 MiB           2       return Message(
+    50   442.47 MiB     0.00 MiB           1           content=RecordDict({"arrays": model_record, "metrics": MetricRecord(metrics)}),
+    51   442.47 MiB     0.00 MiB           1           reply_to=msg,
+    52                                             )
+
+
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\client_app.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    14                                         def _carregar_dados_cliente(context: Context):
+    15                                             partition_id = context.node_config["partition-id"]
+    16                                             distribuicao = context.run_config["distribuicao"]
+    17                                         
+    18                                             # Nomeia os logs deste cliente (vale também para task_train e task_test)
+    19                                             definir_rotulo_profile(distribuicao, f"client{partition_id}")
+    20                                         
+    21                                             return load_data(
+    22                                                 partition_id=partition_id,
+    23                                                 num_partitions=context.node_config["num-partitions"],
+    24                                                 distribuicao=distribuicao,
+    25   437.74 MiB   437.74 MiB           1           batch_size=context.run_config["batch-size"],
+    26                                                 alpha=context.run_config["alpha"],
+    27                                                 bias=context.run_config["bias"],
+    28   437.86 MiB     0.12 MiB           1           seed=context.run_config["seed"],
+    29   437.87 MiB     0.01 MiB           1       )
+
+

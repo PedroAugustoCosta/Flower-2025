@@ -1,0 +1,4 @@
+Algoritmo: AlgoritmoFedDynamic | Distribuição: dirichlet_fixo | Execução: 1
+Tempo Total de Rodagem: 81.41s (1.36 min)
+Acurácia Global Final: 0.5043
+Acurácia Global Máxima: 0.5043

@@ -1,0 +1,300 @@
+[2026-12-19 11:58:15] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 0 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1454.80 / 8151.00 MB | Uso GPU: 16.0% | Uso Mem: 25.0% | Temp: 49°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:15] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 0 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 9.0% | Uso Mem: 2.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:14] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 1 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1452.80 / 8151.00 MB | Uso GPU: 16.0% | Uso Mem: 25.0% | Temp: 49°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:14] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 1 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 15.0% | Uso Mem: 2.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:17] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 2 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 9.0% | Uso Mem: 2.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:17] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 2 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 7.0% | Uso Mem: 1.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:17] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 3 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:17] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 3 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 5.0% | Uso Mem: 1.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:19] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 4 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 5.0% | Uso Mem: 1.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:19] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 4 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1778.68 / 8151.00 MB | Uso GPU: 12.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:19] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 5 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 5.0% | Uso Mem: 1.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:19] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 5 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1778.68 / 8151.00 MB | Uso GPU: 12.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:22] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 6 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1778.68 / 8151.00 MB | Uso GPU: 3.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:22] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 6 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1778.56 / 8151.00 MB | Uso GPU: 18.0% | Uso Mem: 4.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:22] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 7 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1770.25 / 8151.00 MB | Uso GPU: 3.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:22] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 7 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1778.56 / 8151.00 MB | Uso GPU: 18.0% | Uso Mem: 4.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:23] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 8 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1778.56 / 8151.00 MB | Uso GPU: 2.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:23] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 8 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 16.0% | Uso Mem: 4.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:25] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 9 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 2.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:25] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 1 | Cliente 9 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1779.31 / 8151.00 MB | Uso GPU: 4.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:33] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 0 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1923.25 / 8151.00 MB | Uso GPU: 9.0% | Uso Mem: 3.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:33] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 0 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1938.06 / 8151.00 MB | Uso GPU: 16.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:33] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 1 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1923.25 / 8151.00 MB | Uso GPU: 9.0% | Uso Mem: 3.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:33] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 1 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1938.06 / 8151.00 MB | Uso GPU: 16.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:35] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 2 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1938.06 / 8151.00 MB | Uso GPU: 16.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:35] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 2 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1961.68 / 8151.00 MB | Uso GPU: 9.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:35] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 3 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1938.06 / 8151.00 MB | Uso GPU: 2.0% | Uso Mem: 2.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:35] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 3 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1962.87 / 8151.00 MB | Uso GPU: 9.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:38] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 4 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1953.62 / 8151.00 MB | Uso GPU: 4.0% | Uso Mem: 2.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:38] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 4 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1933.18 / 8151.00 MB | Uso GPU: 18.0% | Uso Mem: 4.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:38] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 5 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1953.62 / 8151.00 MB | Uso GPU: 4.0% | Uso Mem: 2.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:38] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 5 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1933.18 / 8151.00 MB | Uso GPU: 18.0% | Uso Mem: 4.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:40] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 6 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1933.18 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:40] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 6 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1842.62 / 8151.00 MB | Uso GPU: 16.0% | Uso Mem: 4.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:40] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 7 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1933.18 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:40] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 7 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1846.62 / 8151.00 MB | Uso GPU: 16.0% | Uso Mem: 4.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:42] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 8 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1846.25 / 8151.00 MB | Uso GPU: 6.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:42] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 8 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1905.62 / 8151.00 MB | Uso GPU: 11.0% | Uso Mem: 4.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:43] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 9 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1846.25 / 8151.00 MB | Uso GPU: 6.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:43] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 2 | Cliente 9 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1995.00 / 8151.00 MB | Uso GPU: 10.0% | Uso Mem: 3.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:51] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 0 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1959.31 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:51] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 0 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1851.37 / 8151.00 MB | Uso GPU: 20.0% | Uso Mem: 4.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:51] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 1 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1959.31 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 52°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:51] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 1 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1851.37 / 8151.00 MB | Uso GPU: 20.0% | Uso Mem: 4.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:53] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 2 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1852.43 / 8151.00 MB | Uso GPU: 20.0% | Uso Mem: 4.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:53] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 2 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1907.75 / 8151.00 MB | Uso GPU: 17.0% | Uso Mem: 5.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:53] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 3 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1852.43 / 8151.00 MB | Uso GPU: 20.0% | Uso Mem: 4.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:53] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 3 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1907.75 / 8151.00 MB | Uso GPU: 17.0% | Uso Mem: 5.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:56] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 4 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1900.18 / 8151.00 MB | Uso GPU: 6.0% | Uso Mem: 2.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:56] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 4 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2067.37 / 8151.00 MB | Uso GPU: 21.0% | Uso Mem: 7.0% | Temp: 55°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:56] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 5 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1900.18 / 8151.00 MB | Uso GPU: 6.0% | Uso Mem: 2.0% | Temp: 53°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:56] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 5 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2050.18 / 8151.00 MB | Uso GPU: 21.0% | Uso Mem: 7.0% | Temp: 55°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:58] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 6 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2070.50 / 8151.00 MB | Uso GPU: 5.0% | Uso Mem: 2.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:58] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 6 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2070.62 / 8151.00 MB | Uso GPU: 7.0% | Uso Mem: 1.0% | Temp: 55°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:58] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 7 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2070.62 / 8151.00 MB | Uso GPU: 5.0% | Uso Mem: 2.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:58:58] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 7 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2050.56 / 8151.00 MB | Uso GPU: 7.0% | Uso Mem: 1.0% | Temp: 55°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:59:00] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 8 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2034.31 / 8151.00 MB | Uso GPU: 6.0% | Uso Mem: 2.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:59:00] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 8 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2029.93 / 8151.00 MB | Uso GPU: 7.0% | Uso Mem: 2.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:59:01] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 9 - ANTES (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2034.31 / 8151.00 MB | Uso GPU: 6.0% | Uso Mem: 2.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:59:01] === Algoritmo: AlgoritmoFedADAP | Dist: adap_non_iid | Execução: 1 | Round 3 | Cliente 9 - DEPOIS (Treino) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 2006.56 / 8151.00 MB | Uso GPU: 3.0% | Uso Mem: 1.0% | Temp: 54°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+

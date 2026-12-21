@@ -1,0 +1,4 @@
+Algoritmo: AlgoritmoFedADAP | Distribuição: adap_case1 | Execução: 1
+Tempo Total de Rodagem: 70.65s (1.18 min)
+Acurácia Global Final: 0.9138
+Acurácia Global Máxima: 0.9138

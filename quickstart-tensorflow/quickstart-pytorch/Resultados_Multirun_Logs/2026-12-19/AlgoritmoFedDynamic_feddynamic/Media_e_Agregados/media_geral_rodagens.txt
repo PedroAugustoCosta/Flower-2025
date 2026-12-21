@@ -1,0 +1,17 @@
+Atualizado em: 2026-12-19 12:06:43
+===============================================================================================
+Algoritmo: AlgoritmoFedDynamic | Distribuição: feddynamic | Rodagens agregadas: 1
+  Acurácia Global Final         : 0.4957 ± 0.0
+  Acurácia Global Máx.          : 0.4957 ± 0.0
+  Tempo Total (s)               : 53.73 ± 0.0
+  RAM Total Python Cliente (MB) : -
+  RAM Total Python Servidor (MB): 5124.96 ± 0.0
+  RAM RSS PID Servidor (MB)     : 1370.18 ± 0.0
+  CPU Processo Cliente (s)      : 1.2781 ± 0.0
+  Wall Treino Cliente (s)       : 1.3353 ± 0.0
+  Uso Núcleo CPU Cliente (%)    : 96.67 ± 0.0
+  GPU VRAM Pico Cliente (MB)    : 19.35 ± 0.0
+  GPU Uso Cliente (%)           : 6.4 ± 0.0
+  GPU VRAM Pico Servidor (MB)   : 13.06 ± 0.0
+  GPU Uso Servidor (%)          : 2.0 ± 0.0
+-----------------------------------------------------------------------------------------------

@@ -1,0 +1,36 @@
+
+--- Round 1 ---
+[2026-12-19 12:00:47] Round 1 | Cliente 0 (PID 17960) | CPU Processo: 5.7031s (User: 5.1406s | Sys: 0.5625s) | Delta Total Python: +12.2500s | Wall: 6.1798s | Uso Núcleo: 92.29%
+[2026-12-19 12:00:47] Round 1 | Cliente 1 (PID 6724) | CPU Processo: 5.7656s (User: 5.3125s | Sys: 0.4531s) | Delta Total Python: +12.2344s | Wall: 6.1781s | Uso Núcleo: 93.32%
+[2026-12-19 12:00:53] Round 1 | Cliente 2 (PID 6724) | CPU Processo: 3.5000s (User: 3.4219s | Sys: 0.0781s) | Delta Total Python: +7.4688s | Wall: 3.5346s | Uso Núcleo: 99.02%
+[2026-12-19 12:00:53] Round 1 | Cliente 3 (PID 17960) | CPU Processo: 3.4844s (User: 3.3594s | Sys: 0.1250s) | Delta Total Python: +7.4531s | Wall: 3.5198s | Uso Núcleo: 98.99%
+[2026-12-19 12:00:57] Round 1 | Cliente 4 (PID 17960) | CPU Processo: 3.3750s (User: 3.2969s | Sys: 0.0781s) | Delta Total Python: +7.2344s | Wall: 3.4485s | Uso Núcleo: 97.87%
+[2026-12-19 12:00:57] Round 1 | Cliente 5 (PID 6724) | CPU Processo: 3.3750s (User: 3.2656s | Sys: 0.1094s) | Delta Total Python: +7.2344s | Wall: 3.4454s | Uso Núcleo: 97.96%
+[2026-12-19 12:01:01] Round 1 | Cliente 6 (PID 6724) | CPU Processo: 3.1406s (User: 3.0469s | Sys: 0.0938s) | Delta Total Python: +6.6719s | Wall: 3.1855s | Uso Núcleo: 98.59%
+[2026-12-19 12:01:01] Round 1 | Cliente 7 (PID 17960) | CPU Processo: 3.1406s (User: 3.0000s | Sys: 0.1406s) | Delta Total Python: +6.6875s | Wall: 3.1851s | Uso Núcleo: 98.60%
+[2026-12-19 12:01:04] Round 1 | Cliente 8 (PID 6724) | CPU Processo: 3.2969s (User: 3.2188s | Sys: 0.0781s) | Delta Total Python: +7.0625s | Wall: 3.3296s | Uso Núcleo: 99.02%
+[2026-12-19 12:01:04] Round 1 | Cliente 9 (PID 17960) | CPU Processo: 3.2969s (User: 3.1719s | Sys: 0.1250s) | Delta Total Python: +7.0469s | Wall: 3.3159s | Uso Núcleo: 99.43%
+
+--- Round 2 ---
+[2026-12-19 12:01:12] Round 2 | Cliente 0 (PID 6724) | CPU Processo: 2.0781s (User: 1.8594s | Sys: 0.2188s) | Delta Total Python: +4.5938s | Wall: 2.1155s | Uso Núcleo: 98.23%
+[2026-12-19 12:01:12] Round 2 | Cliente 1 (PID 17960) | CPU Processo: 2.0938s (User: 1.9688s | Sys: 0.1250s) | Delta Total Python: +4.6094s | Wall: 2.1159s | Uso Núcleo: 98.95%
+[2026-12-19 12:01:14] Round 2 | Cliente 2 (PID 6724) | CPU Processo: 2.1094s (User: 2.0000s | Sys: 0.1094s) | Delta Total Python: +4.6250s | Wall: 2.1566s | Uso Núcleo: 97.81%
+[2026-12-19 12:01:14] Round 2 | Cliente 3 (PID 17960) | CPU Processo: 2.0938s (User: 2.0312s | Sys: 0.0625s) | Delta Total Python: +4.6094s | Wall: 2.1407s | Uso Núcleo: 97.81%
+[2026-12-19 12:01:17] Round 2 | Cliente 4 (PID 17960) | CPU Processo: 2.0156s (User: 1.8281s | Sys: 0.1875s) | Delta Total Python: +4.5156s | Wall: 2.0233s | Uso Núcleo: 99.62%
+[2026-12-19 12:01:17] Round 2 | Cliente 5 (PID 6724) | CPU Processo: 2.0156s (User: 1.9688s | Sys: 0.0469s) | Delta Total Python: +4.5156s | Wall: 2.0177s | Uso Núcleo: 99.90%
+[2026-12-19 12:01:19] Round 2 | Cliente 6 (PID 6724) | CPU Processo: 2.0469s (User: 1.9531s | Sys: 0.0938s) | Delta Total Python: +4.5312s | Wall: 2.0855s | Uso Núcleo: 98.15%
+[2026-12-19 12:01:19] Round 2 | Cliente 7 (PID 17960) | CPU Processo: 2.0469s (User: 1.9375s | Sys: 0.1094s) | Delta Total Python: +4.5312s | Wall: 2.0859s | Uso Núcleo: 98.13%
+[2026-12-19 12:01:22] Round 2 | Cliente 8 (PID 6724) | CPU Processo: 2.1094s (User: 1.9688s | Sys: 0.1406s) | Delta Total Python: +4.5781s | Wall: 2.1110s | Uso Núcleo: 99.92%
+[2026-12-19 12:01:22] Round 2 | Cliente 9 (PID 17960) | CPU Processo: 2.0625s (User: 2.0000s | Sys: 0.0625s) | Delta Total Python: +4.5625s | Wall: 2.0802s | Uso Núcleo: 99.15%
+
+--- Round 3 ---
+[2026-12-19 12:01:28] Round 3 | Cliente 0 (PID 6724) | CPU Processo: 2.0781s (User: 1.9844s | Sys: 0.0938s) | Delta Total Python: +4.6094s | Wall: 2.1004s | Uso Núcleo: 98.94%
+[2026-12-19 12:01:28] Round 3 | Cliente 1 (PID 17960) | CPU Processo: 2.0625s (User: 1.8906s | Sys: 0.1719s) | Delta Total Python: +4.6094s | Wall: 2.1019s | Uso Núcleo: 98.13%
+[2026-12-19 12:01:30] Round 3 | Cliente 2 (PID 6724) | CPU Processo: 2.0312s (User: 1.9062s | Sys: 0.1250s) | Delta Total Python: +4.5312s | Wall: 2.0737s | Uso Núcleo: 97.95%
+[2026-12-19 12:01:30] Round 3 | Cliente 3 (PID 17960) | CPU Processo: 2.0312s (User: 1.9062s | Sys: 0.1250s) | Delta Total Python: +4.5312s | Wall: 2.0718s | Uso Núcleo: 98.04%
+[2026-12-19 12:01:33] Round 3 | Cliente 4 (PID 17960) | CPU Processo: 2.0938s (User: 1.9688s | Sys: 0.1250s) | Delta Total Python: +4.6250s | Wall: 2.1394s | Uso Núcleo: 97.86%
+[2026-12-19 12:01:33] Round 3 | Cliente 5 (PID 6724) | CPU Processo: 2.1250s (User: 2.0156s | Sys: 0.1094s) | Delta Total Python: +4.6250s | Wall: 2.1533s | Uso Núcleo: 98.69%
+[2026-12-19 12:01:35] Round 3 | Cliente 6 (PID 17960) | CPU Processo: 2.0312s (User: 1.8906s | Sys: 0.1406s) | Delta Total Python: +4.5000s | Wall: 2.0626s | Uso Núcleo: 98.48%
+[2026-12-19 12:01:35] Round 3 | Cliente 7 (PID 6724) | CPU Processo: 2.0156s (User: 1.8750s | Sys: 0.1406s) | Delta Total Python: +4.4844s | Wall: 2.0574s | Uso Núcleo: 97.97%
+[2026-12-19 12:01:38] Round 3 | Cliente 8 (PID 17960) | CPU Processo: 2.0000s (User: 1.8594s | Sys: 0.1406s) | Delta Total Python: +4.4688s | Wall: 2.0632s | Uso Núcleo: 96.94%
+[2026-12-19 12:01:38] Round 3 | Cliente 9 (PID 6724) | CPU Processo: 2.0156s (User: 1.9219s | Sys: 0.0938s) | Delta Total Python: +4.5156s | Wall: 2.0946s | Uso Núcleo: 96.23%

@@ -1,0 +1,77 @@
+{
+  "data": "2026-12-12",
+  "algoritmo": "AlgoritmoFedDynamic",
+  "distribuicao": "iid",
+  "execucao": 1,
+  "num_rounds": 2,
+  "tempo_total_s": 80.11,
+  "accuracy_global_final": 0.9577,
+  "accuracy_global_max": 0.9577,
+  "media_geral_ram_python_mb": 2322.07,
+  "media_geral_ram_memprof_peak_mb": 495.38,
+  "rounds": [
+    0,
+    1,
+    2
+  ],
+  "accuracy": [
+    0.0781,
+    0.9151,
+    0.9577
+  ],
+  "loss": [
+    2.305495591103276,
+    0.2777502400022519,
+    0.13247724751576404
+  ],
+  "detalhes_rodadas": [
+    {
+      "data": "2026-12-12",
+      "algoritmo": "AlgoritmoFedDynamic",
+      "distribuicao": "iid",
+      "execucao": 1,
+      "round": 0,
+      "accuracy_global": 0.0781,
+      "loss_global": 2.305495591103276,
+      "eval_acc_clientes": null,
+      "eval_loss_clientes": null,
+      "train_loss_clientes": null,
+      "media_ram_total_python_mb": null,
+      "media_ram_memprof_peak_mb": null,
+      "tempo_rodada_s": null,
+      "tempo_acumulado_s": null
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "AlgoritmoFedDynamic",
+      "distribuicao": "iid",
+      "execucao": 1,
+      "round": 1,
+      "accuracy_global": 0.9151,
+      "loss_global": 0.2777502400022519,
+      "eval_acc_clientes": 0.9051666666666667,
+      "eval_loss_clientes": 0.3164771196481428,
+      "train_loss_clientes": 1.1696260401483118,
+      "media_ram_total_python_mb": 2318.0,
+      "media_ram_memprof_peak_mb": 494.77,
+      "tempo_rodada_s": 44.82,
+      "tempo_acumulado_s": 44.82
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "AlgoritmoFedDynamic",
+      "distribuicao": "iid",
+      "execucao": 1,
+      "round": 2,
+      "accuracy_global": 0.9577,
+      "loss_global": 0.13247724751576404,
+      "eval_acc_clientes": 0.9501666666666666,
+      "eval_loss_clientes": 0.15676494912293398,
+      "train_loss_clientes": 0.27238906507859745,
+      "media_ram_total_python_mb": 2326.14,
+      "media_ram_memprof_peak_mb": 495.99,
+      "tempo_rodada_s": 21.31,
+      "tempo_acumulado_s": 66.13
+    }
+  ]
+}

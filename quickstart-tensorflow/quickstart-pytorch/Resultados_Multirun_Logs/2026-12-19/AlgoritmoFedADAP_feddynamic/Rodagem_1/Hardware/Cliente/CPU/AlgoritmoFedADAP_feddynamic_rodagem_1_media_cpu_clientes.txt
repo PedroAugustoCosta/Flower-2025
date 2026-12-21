@@ -1,0 +1,5 @@
+[2026-12-19 11:51:10] Round  1 | Clientes: 10 | Média CPU Processo: 0.9719s | Média Wall: 1.0152s | Média Uso Núcleo: 96.66%
+[2026-12-19 11:51:21] Round  2 | Clientes: 10 | Média CPU Processo: 0.8094s | Média Wall: 0.8378s | Média Uso Núcleo: 96.63%
+[2026-12-19 11:51:32] Round  3 | Clientes: 10 | Média CPU Processo: 0.8156s | Média Wall: 0.8397s | Média Uso Núcleo: 97.12%
+---------------------------------------------------------------------------------------------------------
+MÉDIA GERAL (3 rodadas) | CPU Processo: 0.8656s | Wall: 0.8976s | Uso Núcleo: 96.80%

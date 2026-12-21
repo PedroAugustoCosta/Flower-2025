@@ -1,0 +1,17 @@
+Atualizado em: 2026-12-19 12:14:26
+===============================================================================================
+Algoritmo: AlgoritmoFedDynamic | Distribuição: adap_non_iid | Rodagens agregadas: 1
+  Acurácia Global Final         : 0.84 ± 0.0
+  Acurácia Global Máx.          : 0.84 ± 0.0
+  Tempo Total (s)               : 77.3 ± 0.0
+  RAM Total Python Cliente (MB) : -
+  RAM Total Python Servidor (MB): 5134.7 ± 0.0
+  RAM RSS PID Servidor (MB)     : 1370.13 ± 0.0
+  CPU Processo Cliente (s)      : 2.849 ± 0.0
+  Wall Treino Cliente (s)       : 2.8941 ± 0.0
+  Uso Núcleo CPU Cliente (%)    : 98.63 ± 0.0
+  GPU VRAM Pico Cliente (MB)    : 19.35 ± 0.0
+  GPU Uso Cliente (%)           : 5.53 ± 0.0
+  GPU VRAM Pico Servidor (MB)   : 13.06 ± 0.0
+  GPU Uso Servidor (%)          : 1.0 ± 0.0
+-----------------------------------------------------------------------------------------------

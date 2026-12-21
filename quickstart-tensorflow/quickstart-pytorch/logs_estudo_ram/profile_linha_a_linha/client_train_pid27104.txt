@@ -1,0 +1,68 @@
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\client_app.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    25   368.88 MiB   368.88 MiB           1   @app.train()
+    26                                         @profile_to_file("client_train")
+    27                                         def train(msg: Message, context: Context):
+    28   369.71 MiB     0.83 MiB           1       model = Net()
+    29   370.22 MiB     0.51 MiB           1       model.load_state_dict(msg.content["arrays"].to_torch_state_dict())
+    30   370.22 MiB     0.00 MiB           1       device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+    31                                         
+    32   429.39 MiB    59.17 MiB           1       trainloader, _ = _carregar_dados_cliente(context)
+    33                                         
+    34   442.89 MiB    13.50 MiB           2       train_loss, metricas_ram = executar_com_monitor_ram(
+    35   429.39 MiB     0.00 MiB           1           train_fn,
+    36   429.39 MiB     0.00 MiB           1           model,
+    37   429.39 MiB     0.00 MiB           1           trainloader,
+    38   429.39 MiB     0.00 MiB           1           context.run_config["local-epochs"],
+    39   429.39 MiB     0.00 MiB           1           msg.content["config"]["lr"],
+    40   429.39 MiB     0.00 MiB           1           device,
+    41                                             )
+    42                                         
+    43   442.91 MiB     0.02 MiB           1       model_record = ArrayRecord(model.state_dict())
+    44   442.91 MiB     0.00 MiB           2       metrics = {
+    45   442.91 MiB     0.00 MiB           1           "train_loss": train_loss,
+    46   442.91 MiB     0.00 MiB           1           "num-examples": len(trainloader.dataset),
+    47   442.91 MiB     0.00 MiB           1           **metricas_ram,
+    48                                             }
+    49   442.91 MiB     0.00 MiB           2       return Message(
+    50   442.91 MiB     0.00 MiB           1           content=RecordDict({"arrays": model_record, "metrics": MetricRecord(metrics)}),
+    51   442.91 MiB     0.00 MiB           1           reply_to=msg,
+    52                                             )
+
+
+Filename: D:\IC\Flower2025\quickstart-tensorflow\quickstart-pytorch\pytorchexample\client_app.py
+
+Line #    Mem usage    Increment  Occurrences   Line Contents
+=============================================================
+    25   438.09 MiB   438.09 MiB           1   @app.train()
+    26                                         @profile_to_file("client_train")
+    27                                         def train(msg: Message, context: Context):
+    28   438.21 MiB     0.12 MiB           1       model = Net()
+    29   438.33 MiB     0.12 MiB           1       model.load_state_dict(msg.content["arrays"].to_torch_state_dict())
+    30   438.33 MiB     0.00 MiB           1       device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
+    31                                         
+    32   438.33 MiB     0.00 MiB           1       trainloader, _ = _carregar_dados_cliente(context)
+    33                                         
+    34   443.73 MiB     5.40 MiB           2       train_loss, metricas_ram = executar_com_monitor_ram(
+    35   438.33 MiB     0.00 MiB           1           train_fn,
+    36   438.33 MiB     0.00 MiB           1           model,
+    37   438.33 MiB     0.00 MiB           1           trainloader,
+    38   438.33 MiB     0.00 MiB           1           context.run_config["local-epochs"],
+    39   438.33 MiB     0.00 MiB           1           msg.content["config"]["lr"],
+    40   438.33 MiB     0.00 MiB           1           device,
+    41                                             )
+    42                                         
+    43   443.73 MiB     0.00 MiB           1       model_record = ArrayRecord(model.state_dict())
+    44   443.73 MiB     0.00 MiB           2       metrics = {
+    45   443.73 MiB     0.00 MiB           1           "train_loss": train_loss,
+    46   443.73 MiB     0.00 MiB           1           "num-examples": len(trainloader.dataset),
+    47   443.73 MiB     0.00 MiB           1           **metricas_ram,
+    48                                             }
+    49   443.73 MiB     0.00 MiB           2       return Message(
+    50   443.73 MiB     0.00 MiB           1           content=RecordDict({"arrays": model_record, "metrics": MetricRecord(metrics)}),
+    51   443.73 MiB     0.00 MiB           1           reply_to=msg,
+    52                                             )
+
+

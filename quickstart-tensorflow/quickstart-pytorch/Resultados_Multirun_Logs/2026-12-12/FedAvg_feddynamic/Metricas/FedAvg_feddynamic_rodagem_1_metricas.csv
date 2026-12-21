@@ -1,0 +1,4 @@
+data,algoritmo,distribuicao,execucao,round,accuracy_global,loss_global,eval_acc_clientes,eval_loss_clientes,train_loss_clientes,media_ram_total_python_mb,media_ram_memprof_peak_mb,tempo_rodada_s,tempo_acumulado_s
+2026-12-12,FedAvg,feddynamic,1,0,0.0958,2.313221207147912,,,,,,,
+2026-12-12,FedAvg,feddynamic,1,1,0.2957,2.073755080186868,0.2957,2.074559084698558,1.0401533563458731,2220.88,442.09,23.58,23.58
+2026-12-12,FedAvg,feddynamic,1,2,0.7205,1.1757851439186289,0.7205,1.1753185415640472,0.5185124439712141,2226.41,444.38,10.26,33.85

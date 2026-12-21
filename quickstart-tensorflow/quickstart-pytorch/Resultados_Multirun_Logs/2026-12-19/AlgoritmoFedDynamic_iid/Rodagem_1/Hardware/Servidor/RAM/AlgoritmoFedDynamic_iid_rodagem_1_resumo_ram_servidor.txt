@@ -1,0 +1,7 @@
+Resumo RAM do Servidor (AlgoritmoFedDynamic | iid | Rodagem 1)
+=========================================================================================================
+Round  1 | RAM Total Python:  5107.85 MB (4.99 GB) | RSS PID Servidor:  1370.14 MB
+Round  2 | RAM Total Python:  5111.13 MB (4.99 GB) | RSS PID Servidor:  1371.12 MB
+Round  3 | RAM Total Python:  5111.67 MB (4.99 GB) | RSS PID Servidor:  1371.83 MB
+---------------------------------------------------------------------------------------------------------
+MÉDIA GERAL (3 rodadas) | RAM Total Python: 5110.22 MB (4.99 GB) | RSS PID Servidor: 1371.03 MB

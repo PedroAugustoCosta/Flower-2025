@@ -1,0 +1,5 @@
+data,algoritmo,distribuicao,execucao,round,accuracy_global,loss_global,eval_acc_clientes,eval_loss_clientes,train_loss_clientes,media_ram_total_python_mb,servidor_ram_total_python_mb,servidor_ram_pid_rss_mb,media_cpu_processo_s,media_wall_time_treino_s,media_cpu_utilizacao_nucleo_pct,media_gpu_vram_pico_alocada_mb,media_gpu_vram_pico_reservada_mb,media_gpu_utilizacao_pct,servidor_gpu_vram_pico_alocada_mb,servidor_gpu_vram_pico_reservada_mb,servidor_gpu_utilizacao_pct,tempo_rodada_s,tempo_acumulado_s
+2026-12-19,FedAvg,iid,1,0,0.0923,2.310967843743819,,,,,,,,,,,,,13.06,24.0,1.0,,
+2026-12-19,FedAvg,iid,1,1,0.9207,0.25678313952646675,0.9108333333333334,0.2915664621089634,1.1371007741511574,,,,1.5437,1.6499,95.03,19.35,24.0,12.0,13.06,24.0,1.0,36.67,36.67
+2026-12-19,FedAvg,iid,1,2,0.961,0.12028092326289869,0.9563333333333335,0.13941975749146782,0.25564378971377244,,,,1.3969,1.4195,98.41,19.35,24.0,12.0,13.06,24.0,1.0,10.26,46.92
+2026-12-19,FedAvg,iid,1,3,0.9726,0.0888831818010658,0.9664999999999999,0.10498583993237272,0.16545855241039625,,,,1.3906,1.43,97.25,19.35,24.0,12.8,13.06,24.0,1.0,10.26,57.18

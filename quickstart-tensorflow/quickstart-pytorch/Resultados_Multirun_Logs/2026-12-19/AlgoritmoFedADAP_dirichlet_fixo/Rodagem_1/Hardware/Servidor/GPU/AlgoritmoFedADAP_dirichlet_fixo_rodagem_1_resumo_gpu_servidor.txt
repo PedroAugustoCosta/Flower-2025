@@ -1,0 +1,8 @@
+Resumo GPU do Servidor (AlgoritmoFedADAP | dirichlet_fixo | Rodagem 1)
+=========================================================================================================
+Round  0 | VRAM Pico Alocada:   13.06 MB | VRAM Pico Reservada:   24.00 MB | Uso GPU:   3.0%
+Round  1 | VRAM Pico Alocada:   13.06 MB | VRAM Pico Reservada:   24.00 MB | Uso GPU:   5.0%
+Round  2 | VRAM Pico Alocada:   13.06 MB | VRAM Pico Reservada:   24.00 MB | Uso GPU:   5.0%
+Round  3 | VRAM Pico Alocada:   13.06 MB | VRAM Pico Reservada:   24.00 MB | Uso GPU:   4.0%
+---------------------------------------------------------------------------------------------------------
+MÉDIA GERAL (4 medições) | VRAM Pico Alocada: 13.06 MB | VRAM Pico Reservada: 24.00 MB | Uso GPU: 4.2%

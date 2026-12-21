@@ -1,0 +1,7 @@
+[2026-12-19 11:41:01] Round  0 | Servidor (Avaliacao_Global) (PID 19744) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 0.00 / 9.12 / 13.06 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1494.18 MB | Uso GPU: 5.0% | Temp: 46°C
+[2026-12-19 11:41:27] Round  1 | Servidor (Agregacao) (PID 19744) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 9.12 / 9.12 / 9.12 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1815.37 MB | Uso GPU: 1.0% | Temp: 44°C
+[2026-12-19 11:41:31] Round  1 | Servidor (Avaliacao_Global) (PID 19744) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 9.12 / 9.12 / 13.06 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1819.81 MB | Uso GPU: 2.0% | Temp: 43°C
+[2026-12-19 11:41:44] Round  2 | Servidor (Agregacao) (PID 19744) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 9.12 / 9.12 / 9.12 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1819.81 MB | Uso GPU: 1.0% | Temp: 43°C
+[2026-12-19 11:41:48] Round  2 | Servidor (Avaliacao_Global) (PID 19744) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 9.12 / 9.12 / 13.06 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1816.12 MB | Uso GPU: 3.0% | Temp: 43°C
+[2026-12-19 11:42:01] Round  3 | Servidor (Agregacao) (PID 19744) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 9.12 / 9.12 / 9.12 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1814.06 MB | Uso GPU: 1.0% | Temp: 43°C
+[2026-12-19 11:42:05] Round  3 | Servidor (Avaliacao_Global) (PID 19744) | Modo: CUDA | VRAM Alocada (Ini/Fim/Pico): 9.12 / 9.12 / 13.06 MB | VRAM Pico Reservada: 24.00 MB | Placa VRAM: 1814.06 MB | Uso GPU: 2.0% | Temp: 43°C

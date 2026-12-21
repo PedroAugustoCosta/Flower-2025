@@ -1,0 +1,2 @@
+data,algoritmo,distribuicao,execucao,num_rounds,tempo_total_s,accuracy_global_final,accuracy_global_max,media_geral_ram_python_mb,media_geral_servidor_ram_python_mb,media_geral_servidor_ram_pid_rss_mb,media_geral_cpu_processo_s,media_geral_wall_time_treino_s,media_geral_cpu_utilizacao_nucleo_pct,media_geral_gpu_vram_pico_alocada_mb,media_geral_gpu_utilizacao_pct,media_geral_servidor_gpu_vram_pico_alocada_mb,media_geral_servidor_gpu_utilizacao_pct
+2026-12-19,FedAvg,adap_case2,1,3,67.03,0.7889,0.7889,,,,1.9375,1.9799,98.01,19.35,9.93,13.06,3.0

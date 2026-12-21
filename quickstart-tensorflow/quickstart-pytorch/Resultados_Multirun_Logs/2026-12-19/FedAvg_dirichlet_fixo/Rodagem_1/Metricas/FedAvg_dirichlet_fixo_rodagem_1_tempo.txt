@@ -1,0 +1,4 @@
+Algoritmo: FedAvg | Distribuição: dirichlet_fixo | Execução: 1
+Tempo Total de Rodagem: 58.67s (0.98 min)
+Acurácia Global Final: 0.6043
+Acurácia Global Máxima: 0.6043

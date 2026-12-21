@@ -1,0 +1,70 @@
+[2026-12-19 11:41:01] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 0 | Servidor (Avaliacao_Global) - ANTES (Avaliacao_Global) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1331.64 / 8151.00 MB | Uso GPU: 7.0% | Uso Mem: 23.0% | Temp: 44°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:41:01] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 0 | Servidor (Avaliacao_Global) - DEPOIS (Avaliacao_Global) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1494.18 / 8151.00 MB | Uso GPU: 5.0% | Uso Mem: 1.0% | Temp: 46°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:41:27] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 1 | Servidor (Agregacao) - ANTES (Agregacao) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1815.37 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 44°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:41:27] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 1 | Servidor (Agregacao) - DEPOIS (Agregacao) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1815.37 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 44°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:41:31] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 1 | Servidor (Avaliacao_Global) - ANTES (Avaliacao_Global) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1815.25 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:41:31] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 1 | Servidor (Avaliacao_Global) - DEPOIS (Avaliacao_Global) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1819.81 / 8151.00 MB | Uso GPU: 2.0% | Uso Mem: 2.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:41:44] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 2 | Servidor (Agregacao) - ANTES (Agregacao) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1819.81 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:41:44] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 2 | Servidor (Agregacao) - DEPOIS (Agregacao) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1819.81 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:41:48] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 2 | Servidor (Avaliacao_Global) - ANTES (Avaliacao_Global) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1816.12 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:41:48] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 2 | Servidor (Avaliacao_Global) - DEPOIS (Avaliacao_Global) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1816.12 / 8151.00 MB | Uso GPU: 3.0% | Uso Mem: 2.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:42:01] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 3 | Servidor (Agregacao) - ANTES (Agregacao) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1814.06 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:42:01] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 3 | Servidor (Agregacao) - DEPOIS (Agregacao) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1814.06 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:42:05] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 3 | Servidor (Avaliacao_Global) - ANTES (Avaliacao_Global) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1814.06 / 8151.00 MB | Uso GPU: 1.0% | Uso Mem: 1.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+
+[2026-12-19 11:42:05] === Algoritmo: FedAvg | Dist: adap_case2 | Execução: 1 | Round 3 | Servidor (Avaliacao_Global) - DEPOIS (Avaliacao_Global) ===
+GPU: NVIDIA GeForce RTX 5060 | VRAM Placa: 1814.06 / 8151.00 MB | Uso GPU: 2.0% | Uso Mem: 1.0% | Temp: 43°C | Qtd Processos Compute: 0
+--------------------------------------------------------------------------------------------------------------
+Nenhum processo CUDA Compute reportado pelo driver NVML neste instante.
+

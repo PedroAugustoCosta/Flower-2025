@@ -1,0 +1,7 @@
+Resumo RAM do Servidor (AlgoritmoFedADAP | adap_case2 | Rodagem 1)
+=========================================================================================================
+Round  1 | RAM Total Python:  4893.84 MB (4.78 GB) | RSS PID Servidor:  1376.53 MB
+Round  2 | RAM Total Python:  5041.36 MB (4.92 GB) | RSS PID Servidor:  1378.55 MB
+Round  3 | RAM Total Python:  5041.86 MB (4.92 GB) | RSS PID Servidor:  1379.02 MB
+---------------------------------------------------------------------------------------------------------
+MÉDIA GERAL (3 rodadas) | RAM Total Python: 4992.35 MB (4.88 GB) | RSS PID Servidor: 1378.03 MB

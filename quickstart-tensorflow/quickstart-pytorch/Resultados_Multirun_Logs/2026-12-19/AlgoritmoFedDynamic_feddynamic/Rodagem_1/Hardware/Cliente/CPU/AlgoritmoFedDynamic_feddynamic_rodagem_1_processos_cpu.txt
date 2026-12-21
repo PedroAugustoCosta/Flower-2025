@@ -1,0 +1,1020 @@
+[2026-12-19 12:06:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - ANTES do Treino ===
+Soma CPU Acumulada Python: 46.5156s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:    6.7031s (User:   4.8750s | Sys:  1.8281s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.3594s (User:  10.7500s | Sys:  3.6094s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.2031s (User:   7.4375s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:    6.6562s (User:   4.7031s | Sys:  1.9531s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.9688s (User:   0.6562s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6406s (User:   1.2500s | Sys:  0.3906s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.8438s (User:   0.4688s | Sys:  0.3750s)
+
+[2026-12-19 12:06:09] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 0 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 53.8281s | Delta CPU Treino: +7.3125s | Wall: 3.6504s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   10.1719s | Delta: + 3.4688s ( 95.02%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.3750s | Delta: + 0.0156s (  0.43%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.3125s | Delta: + 0.1094s (  3.00%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   10.2500s | Delta: + 3.5938s ( 98.45%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0312s (  0.86%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6562s | Delta: + 0.0156s (  0.43%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.9219s | Delta: + 0.0781s (  2.14%)
+
+[2026-12-19 12:06:05] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - ANTES do Treino ===
+Soma CPU Acumulada Python: 46.5000s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:    6.6875s (User:   4.8750s | Sys:  1.8125s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.3594s (User:  10.7500s | Sys:  3.6094s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.2031s (User:   7.4375s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:    6.6562s (User:   4.7031s | Sys:  1.9531s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.9688s (User:   0.6562s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6406s (User:   1.2500s | Sys:  0.3906s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.8438s (User:   0.4688s | Sys:  0.3750s)
+
+[2026-12-19 12:06:09] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 1 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 53.4688s | Delta CPU Treino: +6.9688s | Wall: 3.4848s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   10.0000s | Delta: + 3.3125s ( 95.06%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.3750s | Delta: + 0.0156s (  0.45%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.2969s | Delta: + 0.0938s (  2.69%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   10.0781s | Delta: + 3.4219s ( 98.19%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0312s (  0.90%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6562s | Delta: + 0.0156s (  0.45%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.9219s | Delta: + 0.0781s (  2.24%)
+
+[2026-12-19 12:06:09] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - ANTES do Treino ===
+Soma CPU Acumulada Python: 53.7969s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   10.1562s (User:   7.7812s | Sys:  2.3750s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.3750s (User:  10.7500s | Sys:  3.6250s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.3125s (User:   7.5469s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   10.2344s (User:   7.7500s | Sys:  2.4844s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6562s (User:   1.2656s | Sys:  0.3906s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.9219s (User:   0.4688s | Sys:  0.4531s)
+
+[2026-12-19 12:06:10] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 2 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 56.8438s | Delta CPU Treino: +3.0469s | Wall: 1.2933s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   11.6250s | Delta: + 1.4688s (113.57%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4219s | Delta: + 0.0469s (  3.62%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.3594s | Delta: + 0.0469s (  3.62%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   11.6562s | Delta: + 1.4219s (109.95%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0156s (  1.21%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.9688s | Delta: + 0.0469s (  3.62%)
+
+[2026-12-19 12:06:09] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - ANTES do Treino ===
+Soma CPU Acumulada Python: 54.1562s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   10.3281s (User:   7.8281s | Sys:  2.5000s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4062s (User:  10.7656s | Sys:  3.6406s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.3125s (User:   7.5469s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   10.3906s (User:   7.8594s | Sys:  2.5312s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6562s (User:   1.2656s | Sys:  0.3906s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.9219s (User:   0.4688s | Sys:  0.4531s)
+
+[2026-12-19 12:06:10] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 3 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 57.1719s | Delta CPU Treino: +3.0156s | Wall: 1.2992s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   11.7812s | Delta: + 1.4531s (111.84%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4219s | Delta: + 0.0156s (  1.20%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.3594s | Delta: + 0.0469s (  3.61%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   11.8125s | Delta: + 1.4219s (109.44%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0156s (  1.20%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.9844s | Delta: + 0.0625s (  4.81%)
+
+[2026-12-19 12:06:10] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - ANTES do Treino ===
+Soma CPU Acumulada Python: 57.1875s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   11.7812s (User:   9.0625s | Sys:  2.7188s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4219s (User:  10.7812s | Sys:  3.6406s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.3594s (User:   7.5938s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   11.8281s (User:   9.0469s | Sys:  2.7812s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    0.9844s (User:   0.5000s | Sys:  0.4844s)
+
+[2026-12-19 12:06:12] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 4 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 60.2188s | Delta CPU Treino: +3.0312s | Wall: 1.3232s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   13.2500s | Delta: + 1.4688s (111.00%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4375s | Delta: + 0.0156s (  1.18%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4062s | Delta: + 0.0469s (  3.54%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   13.2969s | Delta: + 1.4688s (111.00%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0156s | Delta: + 0.0312s (  2.36%)
+
+[2026-12-19 12:06:11] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - ANTES do Treino ===
+Soma CPU Acumulada Python: 57.5469s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   11.9531s (User:   9.0625s | Sys:  2.8906s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4219s (User:  10.7812s | Sys:  3.6406s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.3594s (User:   7.5938s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   12.0000s (User:   9.2031s | Sys:  2.7969s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.5000s | Sys:  0.5000s)
+
+[2026-12-19 12:06:12] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 5 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 60.5469s | Delta CPU Treino: +3.0000s | Wall: 1.3318s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   13.4219s | Delta: + 1.4688s (110.28%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4375s | Delta: + 0.0156s (  1.17%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4062s | Delta: + 0.0469s (  3.52%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   13.4531s | Delta: + 1.4531s (109.11%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0156s | Delta: + 0.0156s (  1.17%)
+
+[2026-12-19 12:06:12] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - ANTES do Treino ===
+Soma CPU Acumulada Python: 60.5156s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   13.4062s (User:  10.3125s | Sys:  3.0938s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4375s (User:  10.7969s | Sys:  3.6406s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4062s (User:   7.6406s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   13.4375s (User:  10.3438s | Sys:  3.0938s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0156s (User:   0.5000s | Sys:  0.5156s)
+
+[2026-12-19 12:06:14] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 6 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 63.5156s | Delta CPU Treino: +3.0000s | Wall: 1.3484s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   14.8750s | Delta: + 1.4688s (108.93%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4688s | Delta: + 0.0312s (  2.32%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4062s | Delta: + 0.0000s (  0.00%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   14.8906s | Delta: + 1.4531s (107.77%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0469s (  3.48%)
+
+[2026-12-19 12:06:12] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - ANTES do Treino ===
+Soma CPU Acumulada Python: 60.8906s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   13.5781s (User:  10.3281s | Sys:  3.2500s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4531s (User:  10.8125s | Sys:  3.6406s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4062s (User:   7.6406s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   13.6250s (User:  10.4688s | Sys:  3.1562s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0156s (User:   0.5000s | Sys:  0.5156s)
+
+[2026-12-19 12:06:14] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 7 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 63.9375s | Delta CPU Treino: +3.0469s | Wall: 1.3584s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   15.0625s | Delta: + 1.4844s (109.28%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4844s | Delta: + 0.0312s (  2.30%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4219s | Delta: + 0.0156s (  1.15%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   15.0938s | Delta: + 1.4688s (108.13%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0469s (  3.45%)
+
+[2026-12-19 12:06:14] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - ANTES do Treino ===
+Soma CPU Acumulada Python: 63.8438s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   15.0156s (User:  11.6094s | Sys:  3.4062s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4844s (User:  10.8281s | Sys:  3.6562s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4219s (User:   7.6562s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   15.0469s (User:  11.6250s | Sys:  3.4219s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.5156s | Sys:  0.5469s)
+
+[2026-12-19 12:06:15] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 8 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 66.8125s | Delta CPU Treino: +2.9688s | Wall: 1.3096s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   16.4531s | Delta: + 1.4375s (109.77%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4844s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4531s | Delta: + 0.0312s (  2.39%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   16.5000s | Delta: + 1.4531s (110.96%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0156s (  1.19%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0938s | Delta: + 0.0312s (  2.39%)
+
+[2026-12-19 12:06:14] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - ANTES do Treino ===
+Soma CPU Acumulada Python: 64.2344s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   15.2031s (User:  11.6250s | Sys:  3.5781s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4844s (User:  10.8281s | Sys:  3.6562s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4375s (User:   7.6719s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   15.2344s (User:  11.7812s | Sys:  3.4531s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0312s (User:   1.6406s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.5156s | Sys:  0.5469s)
+
+[2026-12-19 12:06:15] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 1 | Cliente 9 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 67.0469s | Delta CPU Treino: +2.8125s | Wall: 1.3160s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   16.6406s | Delta: + 1.4375s (109.23%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   14.4844s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.4531s | Delta: + 0.0156s (  1.19%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   16.5312s | Delta: + 1.2969s ( 98.55%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0156s (  1.19%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.1094s | Delta: + 0.0469s (  3.56%)
+
+[2026-12-19 12:06:19] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - ANTES do Treino ===
+Soma CPU Acumulada Python: 70.9688s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   17.6406s (User:  13.7656s | Sys:  3.8750s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.2812s (User:  12.3750s | Sys:  3.9062s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5156s (User:   7.7500s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   17.5156s (User:  13.7031s | Sys:  3.8125s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.1875s (User:   0.5469s | Sys:  0.6406s)
+
+[2026-12-19 12:06:20] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 0 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 73.1562s | Delta CPU Treino: +2.1875s | Wall: 0.9412s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   18.7031s | Delta: + 1.0625s (112.89%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3125s | Delta: + 0.0312s (  3.32%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5312s | Delta: + 0.0156s (  1.66%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   18.5781s | Delta: + 1.0625s (112.89%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2031s | Delta: + 0.0156s (  1.66%)
+
+[2026-12-19 12:06:19] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - ANTES do Treino ===
+Soma CPU Acumulada Python: 70.9688s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   17.6406s (User:  13.7656s | Sys:  3.8750s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.2812s (User:  12.3750s | Sys:  3.9062s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5156s (User:   7.7500s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   17.5156s (User:  13.7031s | Sys:  3.8125s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.1875s (User:   0.5469s | Sys:  0.6406s)
+
+[2026-12-19 12:06:20] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 1 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 73.1719s | Delta CPU Treino: +2.2031s | Wall: 0.9551s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   18.7188s | Delta: + 1.0781s (112.88%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3125s | Delta: + 0.0312s (  3.27%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5312s | Delta: + 0.0156s (  1.64%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   18.5781s | Delta: + 1.0625s (111.25%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2031s | Delta: + 0.0156s (  1.64%)
+
+[2026-12-19 12:06:21] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - ANTES do Treino ===
+Soma CPU Acumulada Python: 73.4844s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   18.8594s (User:  14.7500s | Sys:  4.1094s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3125s (User:  12.4062s | Sys:  3.9062s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5312s (User:   7.7656s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   18.7344s (User:  14.5781s | Sys:  4.1562s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2188s (User:   0.5469s | Sys:  0.6719s)
+
+[2026-12-19 12:06:22] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 2 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 75.6875s | Delta CPU Treino: +2.2031s | Wall: 0.9836s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   19.9375s | Delta: + 1.0781s (109.61%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3125s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5312s | Delta: + 0.0000s (  0.00%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   19.8281s | Delta: + 1.0938s (111.20%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0312s (  3.18%)
+
+[2026-12-19 12:06:21] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - ANTES do Treino ===
+Soma CPU Acumulada Python: 73.4844s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   18.8594s (User:  14.7500s | Sys:  4.1094s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3125s (User:  12.4062s | Sys:  3.9062s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5312s (User:   7.7656s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   18.7344s (User:  14.5781s | Sys:  4.1562s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2188s (User:   0.5469s | Sys:  0.6719s)
+
+[2026-12-19 12:06:22] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 3 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 75.6875s | Delta CPU Treino: +2.2031s | Wall: 0.9784s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   19.9375s | Delta: + 1.0781s (110.19%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3125s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5312s | Delta: + 0.0000s (  0.00%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   19.8281s | Delta: + 1.0938s (111.78%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0312s (  3.19%)
+
+[2026-12-19 12:06:22] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - ANTES do Treino ===
+Soma CPU Acumulada Python: 76.0000s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   20.0938s (User:  15.6719s | Sys:  4.4219s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3125s (User:  12.4062s | Sys:  3.9062s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5469s (User:   7.7812s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   19.9688s (User:  15.4688s | Sys:  4.5000s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.5469s | Sys:  0.7031s)
+
+[2026-12-19 12:06:23] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 4 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 78.3438s | Delta CPU Treino: +2.3438s | Wall: 0.9731s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   21.1875s | Delta: + 1.0938s (112.40%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3438s | Delta: + 0.0312s (  3.21%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5781s | Delta: + 0.0312s (  3.21%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0312s (  3.21%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   21.1094s | Delta: + 1.1406s (117.22%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2656s | Delta: + 0.0156s (  1.61%)
+
+[2026-12-19 12:06:22] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - ANTES do Treino ===
+Soma CPU Acumulada Python: 76.0000s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   20.0938s (User:  15.6719s | Sys:  4.4219s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3125s (User:  12.4062s | Sys:  3.9062s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5469s (User:   7.7812s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0312s (User:   0.6094s | Sys:  0.4219s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   19.9688s (User:  15.4688s | Sys:  4.5000s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.5469s | Sys:  0.7031s)
+
+[2026-12-19 12:06:23] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 5 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 78.3594s | Delta CPU Treino: +2.3594s | Wall: 0.9879s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   21.2031s | Delta: + 1.1094s (112.30%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3438s | Delta: + 0.0312s (  3.16%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5781s | Delta: + 0.0312s (  3.16%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0312s (  3.16%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   21.1094s | Delta: + 1.1406s (115.46%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2656s | Delta: + 0.0156s (  1.58%)
+
+[2026-12-19 12:06:23] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - ANTES do Treino ===
+Soma CPU Acumulada Python: 78.7656s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   21.3906s (User:  16.5938s | Sys:  4.7969s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3750s (User:  12.4219s | Sys:  3.9531s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5781s (User:   7.8125s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   21.2812s (User:  16.3438s | Sys:  4.9375s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2812s (User:   0.5469s | Sys:  0.7344s)
+
+[2026-12-19 12:06:24] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 6 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 80.9844s | Delta CPU Treino: +2.2188s | Wall: 0.9626s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   22.4844s | Delta: + 1.0938s (113.63%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3750s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5781s | Delta: + 0.0000s (  0.00%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   22.3906s | Delta: + 1.1094s (115.25%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2969s | Delta: + 0.0156s (  1.62%)
+
+[2026-12-19 12:06:23] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - ANTES do Treino ===
+Soma CPU Acumulada Python: 78.7656s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   21.3906s (User:  16.5938s | Sys:  4.7969s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3750s (User:  12.4219s | Sys:  3.9531s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5781s (User:   7.8125s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   21.2812s (User:  16.3438s | Sys:  4.9375s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2812s (User:   0.5469s | Sys:  0.7344s)
+
+[2026-12-19 12:06:24] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 7 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 81.0000s | Delta CPU Treino: +2.2344s | Wall: 0.9636s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   22.4844s | Delta: + 1.0938s (113.51%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3750s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5781s | Delta: + 0.0000s (  0.00%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   22.4062s | Delta: + 1.1250s (116.75%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2969s | Delta: + 0.0156s (  1.62%)
+
+[2026-12-19 12:06:25] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - ANTES do Treino ===
+Soma CPU Acumulada Python: 81.3281s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   22.6562s (User:  17.5312s | Sys:  5.1250s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3750s (User:  12.4219s | Sys:  3.9531s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5781s (User:   7.8125s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   22.5625s (User:  17.2188s | Sys:  5.3438s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2969s (User:   0.5625s | Sys:  0.7344s)
+
+[2026-12-19 12:06:26] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 8 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 83.5469s | Delta CPU Treino: +2.2188s | Wall: 0.9764s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   23.7500s | Delta: + 1.0938s (112.02%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3750s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5938s | Delta: + 0.0156s (  1.60%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   23.6406s | Delta: + 1.0781s (110.42%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.3281s | Delta: + 0.0312s (  3.20%)
+
+[2026-12-19 12:06:25] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - ANTES do Treino ===
+Soma CPU Acumulada Python: 81.3281s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   22.6562s (User:  17.5312s | Sys:  5.1250s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3750s (User:  12.4219s | Sys:  3.9531s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5781s (User:   7.8125s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   22.5625s (User:  17.2188s | Sys:  5.3438s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2969s (User:   0.5625s | Sys:  0.7344s)
+
+[2026-12-19 12:06:26] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 2 | Cliente 9 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 83.5469s | Delta CPU Treino: +2.2188s | Wall: 0.9762s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   23.7500s | Delta: + 1.0938s (112.04%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   16.3750s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.5938s | Delta: + 0.0156s (  1.60%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   23.6406s | Delta: + 1.0781s (110.44%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.3281s | Delta: + 0.0312s (  3.20%)
+
+[2026-12-19 12:06:30] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 0 - ANTES do Treino ===
+Soma CPU Acumulada Python: 87.6562s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   24.7969s (User:  19.2969s | Sys:  5.5000s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s (User:  13.9844s | Sys:  4.2656s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.6406s (User:   7.8750s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   24.7031s (User:  19.0312s | Sys:  5.6719s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.4062s (User:   0.5781s | Sys:  0.8281s)
+
+[2026-12-19 12:06:31] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 0 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 90.0938s | Delta CPU Treino: +2.4375s | Wall: 1.0270s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   25.9844s | Delta: + 1.1875s (115.63%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.6719s | Delta: + 0.0312s (  3.04%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   25.8906s | Delta: + 1.1875s (115.63%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.4375s | Delta: + 0.0312s (  3.04%)
+
+[2026-12-19 12:06:30] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 1 - ANTES do Treino ===
+Soma CPU Acumulada Python: 87.6562s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   24.7969s (User:  19.2969s | Sys:  5.5000s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s (User:  13.9844s | Sys:  4.2656s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.6406s (User:   7.8750s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   24.7031s (User:  19.0312s | Sys:  5.6719s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.4062s (User:   0.5781s | Sys:  0.8281s)
+
+[2026-12-19 12:06:31] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 1 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 90.0938s | Delta CPU Treino: +2.4375s | Wall: 1.0405s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   25.9844s | Delta: + 1.1875s (114.13%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.6719s | Delta: + 0.0312s (  3.00%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   25.8906s | Delta: + 1.1875s (114.13%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.4375s | Delta: + 0.0312s (  3.00%)
+
+[2026-12-19 12:06:31] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 2 - ANTES do Treino ===
+Soma CPU Acumulada Python: 90.3906s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   26.1406s (User:  20.2188s | Sys:  5.9219s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s (User:  13.9844s | Sys:  4.2656s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.6719s (User:   7.9062s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   26.0312s (User:  20.0312s | Sys:  6.0000s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.4375s (User:   0.5938s | Sys:  0.8438s)
+
+[2026-12-19 12:06:32] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 2 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 92.7656s | Delta CPU Treino: +2.3750s | Wall: 1.0157s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   27.2812s | Delta: + 1.1406s (112.30%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.7031s | Delta: + 0.0312s (  3.08%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   27.2031s | Delta: + 1.1719s (115.38%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.4688s | Delta: + 0.0312s (  3.08%)
+
+[2026-12-19 12:06:31] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 3 - ANTES do Treino ===
+Soma CPU Acumulada Python: 90.4062s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   26.1406s (User:  20.2188s | Sys:  5.9219s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s (User:  13.9844s | Sys:  4.2656s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.6719s (User:   7.9062s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   26.0469s (User:  20.0312s | Sys:  6.0156s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.4375s (User:   0.5938s | Sys:  0.8438s)
+
+[2026-12-19 12:06:32] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 3 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 92.7969s | Delta CPU Treino: +2.3906s | Wall: 1.0186s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   27.2969s | Delta: + 1.1562s (113.51%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.7031s | Delta: + 0.0312s (  3.07%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   27.2188s | Delta: + 1.1719s (115.04%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.4688s | Delta: + 0.0312s (  3.07%)
+
+[2026-12-19 12:06:33] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 4 - ANTES do Treino ===
+Soma CPU Acumulada Python: 93.9375s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   27.7031s (User:  21.1875s | Sys:  6.5156s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s (User:  13.9844s | Sys:  4.2656s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.7031s (User:   7.9375s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   27.9219s (User:  20.9844s | Sys:  6.9375s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.5000s (User:   0.6250s | Sys:  0.8750s)
+
+[2026-12-19 12:06:35] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 4 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 97.6562s | Delta CPU Treino: +3.7188s | Wall: 1.2033s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   29.5781s | Delta: + 1.8750s (155.82%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s | Delta: + 0.0312s (  2.60%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.7656s | Delta: + 0.0625s (  5.19%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   29.6250s | Delta: + 1.7031s (141.53%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.5469s | Delta: + 0.0469s (  3.90%)
+
+[2026-12-19 12:06:33] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 5 - ANTES do Treino ===
+Soma CPU Acumulada Python: 93.9844s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   27.7188s (User:  21.1875s | Sys:  6.5312s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2500s (User:  13.9844s | Sys:  4.2656s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.7031s (User:   7.9375s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   27.9531s (User:  20.9844s | Sys:  6.9688s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.5000s (User:   0.6250s | Sys:  0.8750s)
+
+[2026-12-19 12:06:35] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 5 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 97.6719s | Delta CPU Treino: +3.6875s | Wall: 1.1786s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   29.5781s | Delta: + 1.8594s (157.77%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s | Delta: + 0.0312s (  2.65%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.7656s | Delta: + 0.0625s (  5.30%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   29.6406s | Delta: + 1.6875s (143.18%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.5469s | Delta: + 0.0469s (  3.98%)
+
+[2026-12-19 12:06:35] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 6 - ANTES do Treino ===
+Soma CPU Acumulada Python: 98.6406s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   30.0156s (User:  22.4062s | Sys:  7.6094s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s (User:  14.0000s | Sys:  4.2812s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.7812s (User:   8.0156s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   30.1250s (User:  22.1875s | Sys:  7.9375s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.5781s (User:   0.6406s | Sys:  0.9375s)
+
+[2026-12-19 12:06:38] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 6 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 102.7188s | Delta CPU Treino: +4.0781s | Wall: 1.9247s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   32.0469s | Delta: + 2.0312s (105.53%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.8281s | Delta: + 0.0469s (  2.44%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   32.0312s | Delta: + 1.9062s ( 99.04%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.6719s | Delta: + 0.0938s (  4.87%)
+
+[2026-12-19 12:06:35] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 7 - ANTES do Treino ===
+Soma CPU Acumulada Python: 98.6719s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   30.0312s (User:  22.4062s | Sys:  7.6250s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s (User:  14.0000s | Sys:  4.2812s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.7812s (User:   8.0156s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   30.1406s (User:  22.1875s | Sys:  7.9531s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.5781s (User:   0.6406s | Sys:  0.9375s)
+
+[2026-12-19 12:06:38] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 7 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 102.7969s | Delta CPU Treino: +4.1250s | Wall: 1.9402s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   32.0938s | Delta: + 2.0625s (106.30%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.8281s | Delta: + 0.0469s (  2.42%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   32.0625s | Delta: + 1.9219s ( 99.06%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.6719s | Delta: + 0.0938s (  4.83%)
+
+[2026-12-19 12:06:38] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 8 - ANTES do Treino ===
+Soma CPU Acumulada Python: 103.4375s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   32.4062s (User:  23.9844s | Sys:  8.4219s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s (User:  14.0000s | Sys:  4.2812s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.8281s (User:   8.0625s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   32.3750s (User:  23.6875s | Sys:  8.6875s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.6875s (User:   0.6875s | Sys:  1.0000s)
+
+[2026-12-19 12:06:39] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 8 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 106.1406s | Delta CPU Treino: +2.7031s | Wall: 1.1447s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   33.7500s | Delta: + 1.3438s (117.39%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.8594s | Delta: + 0.0312s (  2.73%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   33.6719s | Delta: + 1.2969s (113.29%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.7188s | Delta: + 0.0312s (  2.73%)
+
+[2026-12-19 12:06:38] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 9 - ANTES do Treino ===
+Soma CPU Acumulada Python: 103.4688s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   32.4219s (User:  24.0000s | Sys:  8.4219s)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s (User:  14.0000s | Sys:  4.2812s)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s (User:   0.3906s | Sys:  0.3125s)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s (User:   0.4688s | Sys:  0.3438s)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.8281s (User:   8.0625s | Sys:  0.7656s)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s (User:   0.6250s | Sys:  0.4375s)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s (User:   0.7500s | Sys:  0.5625s)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   32.3906s (User:  23.6875s | Sys:  8.7031s)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s (User:   0.6875s | Sys:  0.3125s)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s (User:   1.2656s | Sys:  0.4062s)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s (User:   0.8594s | Sys:  0.3906s)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s (User:   1.6562s | Sys:  0.3906s)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.6875s (User:   0.6875s | Sys:  1.0000s)
+
+[2026-12-19 12:06:39] === Algoritmo: AlgoritmoFedDynamic | Dist: feddynamic | Execução: 1 | Round 3 | Cliente 9 - DEPOIS do Treino ===
+Soma CPU Acumulada Python: 106.1562s | Delta CPU Treino: +2.6875s | Wall: 1.1528s | Qtd Processos Python: 13
+-------------------------------------------------------------------------------------------------------------------
+PID: 1928     | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   33.7656s | Delta: + 1.3438s (116.56%)
+PID: 2536     | Processo: python [flwr-simulation.exe]                                   | CPU:   18.2812s | Delta: + 0.0000s (  0.00%)
+PID: 2796     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.7031s | Delta: + 0.0000s (  0.00%)
+PID: 5752     | Processo: python [Ray_Engine: setup_worker.py]                           | CPU:    0.8125s | Delta: + 0.0000s (  0.00%)
+PID: 6388     | Processo: python [Flower_SuperLink | AlgoritmoFedDynamic - feddynamic]   | CPU:    8.8594s | Delta: + 0.0312s (  2.71%)
+PID: 6476     | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0625s | Delta: + 0.0000s (  0.00%)
+PID: 7716     | Processo: python [flwr.exe]                                              | CPU:    1.3125s | Delta: + 0.0000s (  0.00%)
+PID: 13488    | Processo: python [Ray_Engine: default_worker.py]                         | CPU:   33.6719s | Delta: + 1.2812s (111.14%)
+PID: 13584    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.0000s | Delta: + 0.0000s (  0.00%)
+PID: 14028    | Processo: python [Ray_Engine: dashboard.py]                              | CPU:    1.6719s | Delta: + 0.0000s (  0.00%)
+PID: 18476    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.2500s | Delta: + 0.0000s (  0.00%)
+PID: 19108    | Processo: python [flower-superexec.exe]                                  | CPU:    2.0469s | Delta: + 0.0000s (  0.00%)
+PID: 19492    | Processo: python [Ray_Engine: -u]                                        | CPU:    1.7188s | Delta: + 0.0312s (  2.71%)
+

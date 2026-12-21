@@ -1,0 +1,77 @@
+{
+  "data": "2026-12-12",
+  "algoritmo": "FedAvg",
+  "distribuicao": "adap_non_iid",
+  "execucao": 1,
+  "num_rounds": 2,
+  "tempo_total_s": 70.59,
+  "accuracy_global_final": 0.7089,
+  "accuracy_global_max": 0.7089,
+  "media_geral_ram_python_mb": 2229.8,
+  "media_geral_ram_memprof_peak_mb": 446.37,
+  "rounds": [
+    0,
+    1,
+    2
+  ],
+  "accuracy": [
+    0.1308,
+    0.6224,
+    0.7089
+  ],
+  "loss": [
+    2.2992548912386352,
+    1.64577139027511,
+    1.0435210028781166
+  ],
+  "detalhes_rodadas": [
+    {
+      "data": "2026-12-12",
+      "algoritmo": "FedAvg",
+      "distribuicao": "adap_non_iid",
+      "execucao": 1,
+      "round": 0,
+      "accuracy_global": 0.1308,
+      "loss_global": 2.2992548912386352,
+      "eval_acc_clientes": null,
+      "eval_loss_clientes": null,
+      "train_loss_clientes": null,
+      "media_ram_total_python_mb": null,
+      "media_ram_memprof_peak_mb": null,
+      "tempo_rodada_s": null,
+      "tempo_acumulado_s": null
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "FedAvg",
+      "distribuicao": "adap_non_iid",
+      "execucao": 1,
+      "round": 1,
+      "accuracy_global": 0.6224,
+      "loss_global": 1.64577139027511,
+      "eval_acc_clientes": 0.6224000000000001,
+      "eval_loss_clientes": 1.6478050887584688,
+      "train_loss_clientes": 0.4879778271021365,
+      "media_ram_total_python_mb": 2224.56,
+      "media_ram_memprof_peak_mb": 444.19,
+      "tempo_rodada_s": 34.57,
+      "tempo_acumulado_s": 34.57
+    },
+    {
+      "data": "2026-12-12",
+      "algoritmo": "FedAvg",
+      "distribuicao": "adap_non_iid",
+      "execucao": 1,
+      "round": 2,
+      "accuracy_global": 0.7089,
+      "loss_global": 1.0435210028781166,
+      "eval_acc_clientes": 0.7088999999999999,
+      "eval_loss_clientes": 1.0444951970130205,
+      "train_loss_clientes": 0.16116266945906046,
+      "media_ram_total_python_mb": 2235.04,
+      "media_ram_memprof_peak_mb": 448.54,
+      "tempo_rodada_s": 22.27,
+      "tempo_acumulado_s": 56.84
+    }
+  ]
+}

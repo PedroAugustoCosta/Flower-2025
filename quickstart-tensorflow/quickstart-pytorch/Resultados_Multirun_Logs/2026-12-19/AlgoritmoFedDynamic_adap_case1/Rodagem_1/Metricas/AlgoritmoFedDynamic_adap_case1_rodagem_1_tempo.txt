@@ -1,0 +1,4 @@
+Algoritmo: AlgoritmoFedDynamic | Distribuição: adap_case1 | Execução: 1
+Tempo Total de Rodagem: 71.18s (1.19 min)
+Acurácia Global Final: 0.9042
+Acurácia Global Máxima: 0.9042

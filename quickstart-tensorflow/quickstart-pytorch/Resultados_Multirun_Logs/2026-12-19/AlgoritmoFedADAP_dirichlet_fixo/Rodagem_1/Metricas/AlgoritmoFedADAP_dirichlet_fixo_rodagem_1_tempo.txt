@@ -1,0 +1,4 @@
+Algoritmo: AlgoritmoFedADAP | Distribuição: dirichlet_fixo | Execução: 1
+Tempo Total de Rodagem: 69.70s (1.16 min)
+Acurácia Global Final: 0.6551
+Acurácia Global Máxima: 0.6551

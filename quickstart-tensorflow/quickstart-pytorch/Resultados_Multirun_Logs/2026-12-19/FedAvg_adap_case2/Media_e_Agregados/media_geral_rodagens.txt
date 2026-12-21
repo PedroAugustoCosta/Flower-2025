@@ -1,0 +1,17 @@
+Atualizado em: 2026-12-19 11:42:05
+===============================================================================================
+Algoritmo: FedAvg | Distribuição: adap_case2 | Rodagens agregadas: 1
+  Acurácia Global Final         : 0.7889 ± 0.0
+  Acurácia Global Máx.          : 0.7889 ± 0.0
+  Tempo Total (s)               : 67.03 ± 0.0
+  RAM Total Python Cliente (MB) : -
+  RAM Total Python Servidor (MB): -
+  RAM RSS PID Servidor (MB)     : -
+  CPU Processo Cliente (s)      : 1.9375 ± 0.0
+  Wall Treino Cliente (s)       : 1.9799 ± 0.0
+  Uso Núcleo CPU Cliente (%)    : 98.01 ± 0.0
+  GPU VRAM Pico Cliente (MB)    : 19.35 ± 0.0
+  GPU Uso Cliente (%)           : 9.93 ± 0.0
+  GPU VRAM Pico Servidor (MB)   : 13.06 ± 0.0
+  GPU Uso Servidor (%)          : 3.0 ± 0.0
+-----------------------------------------------------------------------------------------------
