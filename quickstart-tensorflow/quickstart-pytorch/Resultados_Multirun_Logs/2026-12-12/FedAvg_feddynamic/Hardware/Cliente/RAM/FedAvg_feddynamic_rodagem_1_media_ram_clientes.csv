@@ -1,3 +1,0 @@
-algoritmo,distribuicao,execucao,round,qtd_clientes,media_ram_total_python_mb,media_ram_memprof_peak_mb
-FedAvg,feddynamic,1,1,10,5052.01,440.59
-FedAvg,feddynamic,1,2,10,5074.08,443.25

@@ -7,8 +7,19 @@ from flwr.app import ArrayRecord, ConfigRecord, Message, MetricRecord
 from flwr.serverapp import Grid
 from flwr.serverapp.strategy import FedAvg
 
+from pytorchexample.monitor_cpu import (
+    consolidar_logs_cpu_rodada,
+    salvar_media_cpu_rodada_servidor,
+)
+from pytorchexample.monitor_gpu import (
+    consolidar_logs_gpu_rodada,
+    executar_com_monitor_gpu,
+    salvar_media_gpu_rodada_servidor,
+)
 from pytorchexample.monitor_ram import (
     consolidar_logs_rodada,
+    executar_com_monitor_ram_servidor,
+    profile_to_file,
     salvar_media_ram_rodada_servidor,
 )
 
@@ -22,6 +33,7 @@ class AlgoritmoFedADAP(FedAvg):
         distribuicao: str,
         execucao: int,
         data_execucao: str,
+        modo_captura: str = "ram",
         *args,
         **kwargs,
     ):
@@ -33,14 +45,21 @@ class AlgoritmoFedADAP(FedAvg):
         self.taxa_aprendizado_global = taxa_aprendizado_global
         self.current_global_weights = None
 
-        # Metadados do padrão atual (logs de RAM e tempos)
+        # Metadados do padrão atual (logs de RAM/CPU/GPU e tempos)
         self.algoritmo = algoritmo
         self.distribuicao = distribuicao
         self.execucao = execucao
         self.data_execucao = data_execucao
+        self.modo_captura = modo_captura.strip().lower()
         self._array_keys: list[str] = []
         self.medias_rodadas_python: list[float] = []
-        self.medias_rodadas_memprof: list[float] = []
+        self.medias_rodadas_cpu: list[float] = []
+        self.medias_rodadas_wall: list[float] = []
+        self.medias_rodadas_cpu_pct: list[float] = []
+        self.medias_rodadas_gpu_aloc: list[float] = []
+        self.medias_rodadas_gpu_res: list[float] = []
+        self.medias_rodadas_gpu_util: list[float] = []
+        self.metricas_servidor_por_rodada: dict[int, dict] = {}
         self._inicio_rodada: dict[int, float] = {}
         self.tempos_rodadas_s: dict[int, float] = {}
 
@@ -74,16 +93,12 @@ class AlgoritmoFedADAP(FedAvg):
         cfg = self._injetar_metadados(server_round, config)
         return super().configure_evaluate(server_round, arrays, cfg, grid)
 
-    def aggregate_train(
+    @profile_to_file("server_aggregate_train")
+    def _executar_agregacao_servidor(
         self,
         server_round: int,
-        replies: Iterable[Message],
-    ) -> tuple[ArrayRecord | None, MetricRecord | None]:
-        replies_list = list(replies)
-        valid_replies = [msg for msg in replies_list if not msg.has_error()]
-        if not valid_replies:
-            return None, None
-
+        valid_replies: list[Message],
+    ) -> tuple[ArrayRecord, float]:
         start_time = time.time()
 
         # ==========================================
@@ -156,11 +171,75 @@ class AlgoritmoFedADAP(FedAvg):
 
         self.current_global_weights = modelo_global_final
 
+        tempo_servidor = time.time() - start_time
+
+        state_dict_global = OrderedDict(
+            (k, torch.from_numpy(np.asarray(v, dtype=pesos[0][idx].dtype)))
+            for idx, (k, v) in enumerate(zip(self._array_keys, self.current_global_weights))
+        )
+        return ArrayRecord(state_dict_global), tempo_servidor
+
+    def aggregate_train(
+        self,
+        server_round: int,
+        replies: Iterable[Message],
+    ) -> tuple[ArrayRecord | None, MetricRecord | None]:
+        replies_list = list(replies)
+        valid_replies = [msg for msg in replies_list if not msg.has_error()]
+        if not valid_replies:
+            return None, None
+
+        # ==========================================
+        # CAPTURA DE RAM E GPU DO SERVIDOR NA AGREGAÇÃO
+        # ==========================================
+        usar_ram_srv = self.modo_captura in ("ram", "ram_gpu", "ram_leve", "ambos_leve", "tudo_leve")
+        usar_gpu_srv = self.modo_captura in ("gpu", "ram_gpu", "ambos_leve", "tudo_leve","cpu_gpu")
+
+        met_srv_ram: dict = {}
+        met_srv_gpu: dict = {}
+        fn_agg = lambda: self._executar_agregacao_servidor(server_round, valid_replies)
+
+        if usar_gpu_srv:
+
+            def fn_agg(f=fn_agg):
+                nonlocal met_srv_gpu
+                res, met_srv_gpu = executar_com_monitor_gpu(
+                    f,
+                    algoritmo=self.algoritmo,
+                    distribuicao=self.distribuicao,
+                    execucao=self.execucao,
+                    round_num=server_round,
+                    data_execucao=self.data_execucao,
+                    papel="Servidor",
+                    etapa="Agregacao",
+                )
+                return res
+
+        if usar_ram_srv:
+
+            def fn_agg(f=fn_agg):
+                nonlocal met_srv_ram
+                res, met_srv_ram = executar_com_monitor_ram_servidor(
+                    f,
+                    algoritmo=self.algoritmo,
+                    distribuicao=self.distribuicao,
+                    execucao=self.execucao,
+                    round_num=server_round,
+                    etapa="Agregacao",
+                    data_execucao=self.data_execucao,
+                )
+                return res
+
+        arrays_global, tempo_servidor = fn_agg()
+
+        if met_srv_ram or met_srv_gpu:
+            self.metricas_servidor_por_rodada.setdefault(server_round, {}).update(
+                {**met_srv_ram, **met_srv_gpu}
+            )
+
         # ==========================================
         # CONSOLIDAÇÃO DE LOGS E SAÍDA NO PADRÃO ATUAL
         # ==========================================
-        tempo_servidor = time.time() - start_time
-
         consolidar_logs_rodada(
             data_execucao=self.data_execucao,
             algoritmo=self.algoritmo,
@@ -168,22 +247,48 @@ class AlgoritmoFedADAP(FedAvg):
             execucao=self.execucao,
             round_num=server_round,
         )
+        consolidar_logs_cpu_rodada(
+            data_execucao=self.data_execucao,
+            algoritmo=self.algoritmo,
+            distribuicao=self.distribuicao,
+            execucao=self.execucao,
+            round_num=server_round,
+        )
+        consolidar_logs_gpu_rodada(
+            data_execucao=self.data_execucao,
+            algoritmo=self.algoritmo,
+            distribuicao=self.distribuicao,
+            execucao=self.execucao,
+            round_num=server_round,
+        )
 
-        consumos_python = [
-            float(msg.content["metrics"]["ram_total_python_mb"])
-            for msg in valid_replies
-            if "ram_total_python_mb" in msg.content["metrics"]
-        ]
-        consumos_memprof = [
-            float(msg.content["metrics"]["ram_memprof_peak_mb"])
-            for msg in valid_replies
-            if "ram_memprof_peak_mb" in msg.content["metrics"]
-        ]
-        train_losses = [
-            float(msg.content["metrics"]["train_loss"])
-            for msg in valid_replies
-            if "train_loss" in msg.content["metrics"]
-        ]
+        consumos_python: list[float] = []
+        cpus: list[float] = []
+        walls: list[float] = []
+        pcts: list[float] = []
+        gpu_aloc: list[float] = []
+        gpu_res: list[float] = []
+        gpu_util: list[float] = []
+        train_losses: list[float] = []
+
+        for msg in valid_replies:
+            mc = msg.content["metrics"]
+            if "ram_total_python_mb" in mc:
+                consumos_python.append(float(mc["ram_total_python_mb"]))
+            if "cpu_processo_s" in mc:
+                cpus.append(float(mc["cpu_processo_s"]))
+            if "wall_time_treino_s" in mc:
+                walls.append(float(mc["wall_time_treino_s"]))
+            if "cpu_utilizacao_nucleo_pct" in mc:
+                pcts.append(float(mc["cpu_utilizacao_nucleo_pct"]))
+            if "gpu_vram_pico_alocada_mb" in mc:
+                gpu_aloc.append(float(mc["gpu_vram_pico_alocada_mb"]))
+            if "gpu_vram_pico_reservada_mb" in mc:
+                gpu_res.append(float(mc["gpu_vram_pico_reservada_mb"]))
+            if "gpu_utilizacao_pct" in mc:
+                gpu_util.append(float(mc["gpu_utilizacao_pct"]))
+            if "train_loss" in mc:
+                train_losses.append(float(mc["train_loss"]))
 
         metrics_dict = {
             "servidor_tempo_agregacao_s": round(float(tempo_servidor), 4),
@@ -193,30 +298,59 @@ class AlgoritmoFedADAP(FedAvg):
         }
 
         if consumos_python:
-            media_python, media_memprof = salvar_media_ram_rodada_servidor(
+            media_python = salvar_media_ram_rodada_servidor(
                 data_execucao=self.data_execucao,
                 algoritmo=self.algoritmo,
                 distribuicao=self.distribuicao,
                 execucao=self.execucao,
                 round_num=server_round,
                 consumos_python_mb=consumos_python,
-                consumos_memprof_peak_mb=consumos_memprof,
             )
             self.medias_rodadas_python.append(media_python)
-            self.medias_rodadas_memprof.append(media_memprof)
             metrics_dict["ram_total_python_mb"] = round(media_python, 2)
-            metrics_dict["ram_memprof_peak_mb"] = round(media_memprof, 2)
+
+        if cpus:
+            m_cpu, m_wall, m_pct = salvar_media_cpu_rodada_servidor(
+                data_execucao=self.data_execucao,
+                algoritmo=self.algoritmo,
+                distribuicao=self.distribuicao,
+                execucao=self.execucao,
+                round_num=server_round,
+                cpu_processo_lista=cpus,
+                wall_time_lista=walls,
+                utilizacao_lista=pcts,
+            )
+            self.medias_rodadas_cpu.append(m_cpu)
+            self.medias_rodadas_wall.append(m_wall)
+            self.medias_rodadas_cpu_pct.append(m_pct)
+            metrics_dict["cpu_processo_s"] = round(m_cpu, 4)
+            metrics_dict["wall_time_treino_s"] = round(m_wall, 4)
+            metrics_dict["cpu_utilizacao_nucleo_pct"] = round(m_pct, 2)
+
+        if gpu_aloc:
+            m_aloc, m_res, m_util = salvar_media_gpu_rodada_servidor(
+                data_execucao=self.data_execucao,
+                algoritmo=self.algoritmo,
+                distribuicao=self.distribuicao,
+                execucao=self.execucao,
+                round_num=server_round,
+                vram_pico_lista=gpu_aloc,
+                vram_reservada_lista=gpu_res,
+                gpu_util_lista=gpu_util,
+            )
+            self.medias_rodadas_gpu_aloc.append(m_aloc)
+            self.medias_rodadas_gpu_res.append(m_res)
+            self.medias_rodadas_gpu_util.append(m_util)
+            metrics_dict["gpu_vram_pico_alocada_mb"] = round(m_aloc, 2)
+            metrics_dict["gpu_vram_pico_reservada_mb"] = round(m_res, 2)
+            metrics_dict["gpu_utilizacao_pct"] = round(m_util, 2)
 
         if server_round in self._inicio_rodada:
             self.tempos_rodadas_s[server_round] = (
                 time.perf_counter() - self._inicio_rodada[server_round]
             )
 
-        state_dict_global = OrderedDict(
-            (k, torch.from_numpy(np.asarray(v, dtype=pesos[0][idx].dtype)))
-            for idx, (k, v) in enumerate(zip(self._array_keys, self.current_global_weights))
-        )
-        return ArrayRecord(state_dict_global), MetricRecord(metrics_dict)
+        return arrays_global, MetricRecord(metrics_dict)
 
     def aggregate_evaluate(
         self,

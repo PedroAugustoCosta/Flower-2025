@@ -1,4 +1,0 @@
-data,algoritmo,distribuicao,execucao,round,accuracy_global,loss_global,eval_acc_clientes,eval_loss_clientes,train_loss_clientes,media_ram_total_python_mb,media_ram_memprof_peak_mb,tempo_rodada_s,tempo_acumulado_s
-2026-12-12,FedAvg,adap_non_iid,1,0,0.1308,2.2992548912386352,,,,,,,
-2026-12-12,FedAvg,adap_non_iid,1,1,0.6224,1.64577139027511,0.6224000000000001,1.6478050887584688,0.4879778271021365,2224.56,444.19,34.57,34.57
-2026-12-12,FedAvg,adap_non_iid,1,2,0.7089,1.0435210028781166,0.7088999999999999,1.0444951970130205,0.16116266945906046,2235.04,448.54,22.27,56.84

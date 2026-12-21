@@ -9,7 +9,7 @@ import torch.nn.functional as F
 from torch.utils.data import DataLoader, Subset
 from torchvision.datasets import MNIST
 from torchvision.transforms import Compose, Normalize, ToTensor
-
+from pytorchexample.monitor_cpu import registrar_profile_cpu
 from pytorchexample.distribuicoes import (
     distribuicao_adap_case1,
     distribuicao_adap_case2,
@@ -147,6 +147,7 @@ def load_centralized_dataset(batch_size: int = 128):
 
 
 @profile_to_file("task_train")
+@registrar_profile_cpu
 def train(net, trainloader, epochs, lr, device):
     net.to(device)
     criterion = nn.CrossEntropyLoss().to(device)
@@ -167,6 +168,7 @@ def train(net, trainloader, epochs, lr, device):
 
 
 @profile_to_file("task_test")
+@registrar_profile_cpu
 def test(net, testloader, device):
     net.to(device)
     criterion = nn.CrossEntropyLoss()

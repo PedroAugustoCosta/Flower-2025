@@ -1,3 +1,0 @@
-algoritmo,distribuicao,execucao,round,qtd_clientes,media_ram_total_python_mb,media_ram_memprof_peak_mb
-FedAvg,adap_non_iid,1,1,10,5133.79,442.44
-FedAvg,adap_non_iid,1,2,10,5165.76,445.67

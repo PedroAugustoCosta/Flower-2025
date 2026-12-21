@@ -1,4 +1,0 @@
-Algoritmo: AlgoritmoFedDynamic | Distribuição: feddynamic | Execução: 1
-Tempo Total de Rodagem: 57.02s (0.95 min)
-Acurácia Global Final: 0.3678
-Acurácia Global Máxima: 0.4817

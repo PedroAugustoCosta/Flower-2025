@@ -1,4 +1,0 @@
-Algoritmo: FedAvg | Distribuição: iid | Execução: 1
-Tempo Total de Rodagem: 79.36s (1.32 min)
-Acurácia Global Final: 0.9628
-Acurácia Global Máxima: 0.9628

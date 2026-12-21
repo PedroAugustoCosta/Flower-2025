@@ -1,4 +1,0 @@
-data,algoritmo,distribuicao,execucao,round,accuracy_global,loss_global,eval_acc_clientes,eval_loss_clientes,train_loss_clientes,media_ram_total_python_mb,media_ram_memprof_peak_mb,tempo_rodada_s,tempo_acumulado_s
-2026-12-12,AlgoritmoFedADAP,dirichlet_fixo,1,0,0.0966,2.308064795747588,,,,,,,
-2026-12-12,AlgoritmoFedADAP,dirichlet_fixo,1,1,0.2382,2.1304120293146447,0.2382,2.1287582259625197,0.3647384098410656,2222.77,445.58,33.5,33.5
-2026-12-12,AlgoritmoFedADAP,dirichlet_fixo,1,2,0.5188,1.5924259046965008,0.5188,1.584198741056025,0.12486378933967594,2238.95,450.53,23.28,56.78

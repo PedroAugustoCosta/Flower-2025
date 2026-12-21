@@ -15,7 +15,13 @@ torch.set_num_threads(1)
 from flwr.app import ArrayRecord, Context, Message, MetricRecord, RecordDict
 from flwr.clientapp import ClientApp
 
-from pytorchexample.monitor_ram import executar_com_monitor_ram, profile_to_file
+from pytorchexample.monitor_cpu import executar_com_monitor_cpu, registrar_profile_cpu
+from pytorchexample.monitor_gpu import executar_com_monitor_gpu
+from pytorchexample.monitor_ram import (
+    definir_profile_ram_ativo,
+    executar_com_monitor_ram,
+    profile_to_file,
+)
 from pytorchexample.task import Net, load_data
 from pytorchexample.task import test as test_fn
 from pytorchexample.task import train as train_fn
@@ -69,6 +75,7 @@ def get_distribuicao_percentual(trainloader, num_classes: int = 10):
 
 
 @profile_to_file("client_train")
+@registrar_profile_cpu
 def _executar_treino_cliente(msg: Message, context: Context, tipo_alg: str):
     cfg = msg.content["config"]
     device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
@@ -181,27 +188,79 @@ def train(msg: Message, context: Context):
     client_id = int(context.node_config["partition-id"])
     tipo_alg = _normalizar_algoritmo(algoritmo)
 
-    (
-        (model_record, train_loss, num_examples, extra_metrics),
-        metricas_ram,
-    ) = executar_com_monitor_ram(
-        _executar_treino_cliente,
-        msg,
-        context,
-        tipo_alg,
-        algoritmo=algoritmo,
-        distribuicao=distribuicao,
-        execucao=execucao,
-        round_num=round_num,
-        client_id=client_id,
-        data_execucao=data_execucao,
-    )
+    modo = str(context.run_config.get("modo-captura", "ram")).strip().lower()
+    usar_ram = modo in ("ram", "ram_gpu", "ram_leve", "ambos_leve", "tudo_leve")
+    usar_ram_linhas = modo in ("ram", "ram_gpu")
+    usar_cpu = modo in ("cpu", "cpu_leve", "ambos_leve", "tudo_leve","cpu_gpu")
+    usar_cpu_linhas = modo in ("cpu","cpu_gpu")
+    usar_gpu = modo in ("gpu", "ram_gpu", "ambos_leve", "tudo_leve","cpu_gpu")
+
+    # Liga/desliga @profile_to_file antes de entrar no treino (vale para client_train, task_train e task_test)
+    definir_profile_ram_ativo(usar_ram_linhas)
+
+    metricas_ram: dict = {}
+    metricas_cpu: dict = {}
+    metricas_gpu: dict = {}
+
+    fn_exec = lambda: _executar_treino_cliente(msg, context, tipo_alg)
+
+    if usar_gpu:
+
+        def fn_exec(f=fn_exec):
+            nonlocal metricas_gpu
+            res, metricas_gpu = executar_com_monitor_gpu(
+                f,
+                algoritmo=algoritmo,
+                distribuicao=distribuicao,
+                execucao=execucao,
+                round_num=round_num,
+                data_execucao=data_execucao,
+                papel="Cliente",
+                client_id=client_id,
+                etapa="Treino",
+            )
+            return res
+
+    if usar_cpu:
+
+        def fn_exec(f=fn_exec):
+            nonlocal metricas_cpu
+            res, metricas_cpu = executar_com_monitor_cpu(
+                f,
+                algoritmo=algoritmo,
+                distribuicao=distribuicao,
+                execucao=execucao,
+                round_num=round_num,
+                client_id=client_id,
+                data_execucao=data_execucao,
+                ativar_line_profiler=usar_cpu_linhas,
+            )
+            return res
+
+    if usar_ram:
+
+        def fn_exec(f=fn_exec):
+            nonlocal metricas_ram
+            res, metricas_ram = executar_com_monitor_ram(
+                f,
+                algoritmo=algoritmo,
+                distribuicao=distribuicao,
+                execucao=execucao,
+                round_num=round_num,
+                client_id=client_id,
+                data_execucao=data_execucao,
+            )
+            return res
+
+    model_record, train_loss, num_examples, extra_metrics = fn_exec()
 
     metrics = {
         "train_loss": float(train_loss),
         "num-examples": num_examples,
         **extra_metrics,
         **metricas_ram,
+        **metricas_cpu,
+        **metricas_gpu,
     }
     return Message(
         content=RecordDict({"arrays": model_record, "metrics": MetricRecord(metrics)}),
